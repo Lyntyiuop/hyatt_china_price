@@ -6,7 +6,6 @@
 """
 
 import json
-import re
 import sys
 import time
 from datetime import date, timedelta, datetime
@@ -196,75 +195,175 @@ def parse_all_room_types(api_response):
     return hotels_data
 
 
-PROVINCES = [
-    ("上海市", "shanghai"),
-    ("北京市", "beijing"),
-    ("天津市", "tianjin"),
-    ("重庆市", "chongqing"),
-    ("河北省", "hebei"),
-    ("山西省", "shanxi"),
-    ("内蒙古自治区", "neimenggu"),
-    ("辽宁省", "liaoning"),
-    ("吉林省", "jilin"),
-    ("黑龙江省", "heilongjiang"),
-    ("江苏省", "jiangsu"),
-    ("浙江省", "zhejiang"),
-    ("安徽省", "anhui"),
-    ("福建省", "fujian"),
-    ("江西省", "jiangxi"),
-    ("山东省", "shandong"),
-    ("河南省", "henan"),
-    ("湖北省", "hubei"),
-    ("湖南省", "hunan"),
-    ("广东省", "guangdong"),
-    ("广西壮族自治区", "guangxi"),
-    ("海南省", "hainan"),
-    ("四川省", "sichuan"),
-    ("贵州省", "guizhou"),
-    ("云南省", "yunnan"),
-    ("西藏自治区", "xizang"),
-    ("陕西省", "shaanxi"),
-    ("甘肃省", "gansu"),
-    ("青海省", "qinghai"),
-    ("宁夏回族自治区", "ningxia"),
-    ("新疆维吾尔自治区", "xinjiang"),
-    ("香港特别行政区", "hongkong"),
-    ("澳门特别行政区", "macau"),
-    ("台湾省", "taiwan"),
+# 凯悦仅支持城市级搜索，不支持省份级搜索
+# 格式: (城市名, 省份名, 省份英文slug)
+CITY_PROVINCE_MAP = [
+    # === 直辖市 ===
+    ("上海", "上海市", "shanghai"),
+    ("北京", "北京市", "beijing"),
+    ("天津", "天津市", "tianjin"),
+    ("重庆", "重庆市", "chongqing"),
+    # === 广东省 ===
+    ("广州", "广东省", "guangdong"),
+    ("深圳", "广东省", "guangdong"),
+    # ("珠海", "广东省", "guangdong"),
+    # ("东莞", "广东省", "guangdong"),
+    ("佛山", "广东省", "guangdong"),
+    ("汕头", "广东省", "guangdong"),
+    # === 浙江省 ===
+    ("杭州", "浙江省", "zhejiang"),
+    ("宁波", "浙江省", "zhejiang"),
+    ("嘉兴", "浙江省", "zhejiang"),
+    # ("绍兴", "浙江省", "zhejiang"),
+    ("湖州", "浙江省", "zhejiang"),
+    # ("乌镇", "浙江省", "zhejiang"),
+    ("衢州", "浙江省", "zhejiang"),
+    # === 江苏省 ===
+    ("南京", "江苏省", "jiangsu"),
+    ("苏州", "江苏省", "jiangsu"),
+    # ("无锡", "江苏省", "jiangsu"),
+    ("徐州", "江苏省", "jiangsu"),
+    # ("镇江", "江苏省", "jiangsu"),
+    # ("南通", "江苏省", "jiangsu"),
+    ("连云港", "江苏省", "jiangsu"),
+    # === 福建省 ===
+    ("福州", "福建省", "fujian"),
+    ("厦门", "福建省", "fujian"),
+    # === 海南省 ===
+    ("三亚", "海南省", "hainan"),
+    ("陵水", "海南省", "hainan"),
+    # === 四川省 ===
+    ("成都", "四川省", "sichuan"),
+    ("南充", "四川省", "sichuan"),
+    # === 云南省 ===
+    ("昆明", "云南省", "yunnan"),
+    ("丽江", "云南省", "yunnan"),
+    ("腾冲", "云南省", "yunnan"),
+    ("西双版纳", "云南省", "yunnan"),
+    # === 湖南省 ===
+    ("长沙", "湖南省", "hunan"),
+    # ("株洲", "湖南省", "hunan"),
+    # === 湖北省 ===
+    ("武汉", "湖北省", "hubei"),
+    # === 陕西省 ===
+    ("西安", "陕西省", "shaanxi"),
+    # === 甘肃省 ===
+    ("兰州", "甘肃省", "gansu"),
+    # === 贵州省 ===
+    ("贵阳", "贵州省", "guizhou"),
+    # === 吉林省 ===
+    ("长春", "吉林省", "jilin"),
+    ("长白山", "吉林省", "jilin"),
+    # === 辽宁省 ===
+    ("沈阳", "辽宁省", "liaoning"),
+    ("大连", "辽宁省", "liaoning"),
+    # === 山东省 ===
+    ("济南", "山东省", "shandong"),
+    ("青岛", "山东省", "shandong"),
+    ("临沂", "山东省", "shandong"),
+    ("烟台", "山东省", "shandong"),
+    ("潍坊", "山东省", "shandong"),
+    ("日照", "山东省", "shandong"),
+    # === 安徽省 ===
+    ("合肥", "安徽省", "anhui"),
+    ("黄山", "安徽省", "anhui"),
+    # === 山西省 ===
+    ("太原", "山西省", "shanxi"),
+    # === 广西壮族自治区 ===
+    ("柳州", "广西壮族自治区", "guangxi"),
+    # === 江西省 ===
+    ("景德镇", "江西省", "jiangxi"),
+    # === 河北省 ===
+    ("张家口", "河北省", "hebei"),
+    ("沧州", "河北省", "hebei"),
+    # === 河南省 ===
+    ("许昌", "河南省", "henan"),
+    # === 宁夏回族自治区 ===
+    ("银川", "宁夏回族自治区", "ningxia"),
+    # === 黑龙江省 ===
+    ("哈尔滨", "黑龙江省", "heilongjiang"),
+    # === 内蒙古自治区 ===
+    ("呼和浩特", "内蒙古自治区", "neimenggu"),
+    ("鄂尔多斯", "内蒙古自治区", "neimenggu"),
+    # === 西藏自治区 ===
+    ("拉萨", "西藏自治区", "xizang"),
+    # === 新疆维吾尔自治区 ===
+    ("赛里木湖", "新疆维吾尔自治区", "xinjiang"),
+    ("阿勒泰", "新疆维吾尔自治区", "xinjiang"),
+    ("阿克苏", "新疆维吾尔自治区", "xinjiang"),
+    ("喀什", "新疆维吾尔自治区", "xinjiang"),
+    # === 特别行政区 / 台湾 ===
+    ("香港", "香港特别行政区", "hongkong"),
+    ("澳门", "澳门特别行政区", "macau"),
+    ("台北", "台湾省", "taiwan"),
+    ("新竹", "台湾省", "taiwan"),
 ]
 
 
 if __name__ == "__main__":
+    import os as _os
+    _os.makedirs("data", exist_ok=True)
+
     today = date.today()
     checkin = today.isoformat()
     checkout = (today + timedelta(days=1)).isoformat()
     print(f"记录时间：{datetime.now().isoformat()}")
     print(f"入住日期：{checkin} → {checkout}")
 
-    for destination, destination_en in PROVINCES:
-        output_path = f"data/hyatt_{destination_en}_hotels.json"
+    # 按省份累积酒店（因为同一省份多个城市可能返回相同酒店）
+    province_hotels = {}  # {province_en: {hotel_id: hotel_data}}
+    province_name_map = {}  # {province_en: province_cn}
+
+    total_cities = len(CITY_PROVINCE_MAP)
+    for i, (city, province, province_en) in enumerate(CITY_PROVINCE_MAP):
+        province_name_map[province_en] = province
+        if province_en not in province_hotels:
+            province_hotels[province_en] = {}
+
         print(f"\n{'='*50}")
-        print(f"正在获取凯悦{destination}各酒店最低价...")
+        print(f"[{i+1}/{total_cities}] 正在获取凯悦 {province} {city} 各酒店最低价...")
 
         try:
-            raw_data = get_china_hotels(checkin, checkout, destination)
-            hotels_with_rooms = parse_all_room_types(raw_data)
+            raw_data = get_china_hotels(checkin, checkout, city)
+            hotels = parse_all_room_types(raw_data)
 
-            record = {
-                "record_time": datetime.now().isoformat(),
-                "checkin_date": checkin,
-                "checkout_date": checkout,
-                "destination": destination,
-                "hotels": hotels_with_rooms,
-            }
+            # 按 hotel_id 去重，合并到省份中
+            added = 0
+            for h in hotels:
+                hid = h["hotel_id"]
+                if hid and hid not in province_hotels[province_en]:
+                    province_hotels[province_en][hid] = h
+                    added += 1
 
-            # 确保目录存在
-            import os
-            os.makedirs("data", exist_ok=True)
-
-            with open(output_path, "a", encoding="utf-8") as f:
-                json.dump(record, f, ensure_ascii=False, indent=2)
-            print(f"  ✓ {destination}: {len(hotels_with_rooms)} 家酒店，已保存到 {output_path}")
+            print(f"  ✓ {city}: 搜到 {len(hotels)} 家，新增 {added} 家（省份累计 {len(province_hotels[province_en])} 家）")
 
         except Exception as e:
-            print(f"  ✗ {destination}: 获取失败 - {e}")
+            print(f"  ✗ {city}: 获取失败 - {e}")
+
+        # 城市间延迟，避免被限流
+        if i < total_cities - 1:
+            time.sleep(2)
+
+    # 写入各省份数据文件
+    print(f"\n{'='*50}")
+    print("写入各省份数据文件...")
+    for province_en, hotels_dict in province_hotels.items():
+        province = province_name_map[province_en]
+        hotels_list = list(hotels_dict.values())
+        output_path = f"data/hyatt_{province_en}_hotels.json"
+
+        record = {
+            "record_time": datetime.now().isoformat(),
+            "checkin_date": checkin,
+            "checkout_date": checkout,
+            "destination": province,
+            "hotels": hotels_list,
+        }
+
+        with open(output_path, "a", encoding="utf-8") as f:
+            json.dump(record, f, ensure_ascii=False, indent=2)
+        print(f"  {province}({province_en}): {len(hotels_list)} 家酒店 → {output_path}")
+
+    # 汇总
+    total_hotels = sum(len(v) for v in province_hotels.values())
+    print(f"\n总计: {total_cities} 个城市, {total_hotels} 家酒店（去重后）")
