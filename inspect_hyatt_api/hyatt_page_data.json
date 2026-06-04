@@ -1,0 +1,74 @@
+{
+  "next_data": null,
+  "script_data": [],
+  "hotel_dom_samples": [
+    {
+      "selector": "[class*=\"HotelCard\" i]",
+      "text": "1 / 12上海中山公园凯悦嘉荟酒店奖励类别 15.2公里+2+3起始房价:¥568平均/晚酒店网站查看房价",
+      "html": "<div tabindex=\"0\" role=\"listitem\" aria-labelledby=\"map-result-card-title-shacp\" class=\"HotelCard_card__Z2ATF HotelCard_display_flex__5F3uE HotelCard_card_redesign__Z2wzQ\" data-js=\"hotel-card\" data-spirit-code=\"shacp\" data-brand=\"caption\" data-booking-status=\"BOOKABLE\" data-distance-from-centerpoint=\"3.211972841170628\" data-rate=\"568\" data-currency-code=\"CNY\" data-leading-rate-plan-code=\"MYHI\" data-state=\"default\"><div class=\"HotelCard_media_redesign__aRe_s\" data-js=\"hotel-card-image\"><div class="
+    },
+    {
+      "selector": "[class*=\"HotelCard\" i]",
+      "text": "上海中山公园凯悦嘉荟酒店奖励类别 15.2公里+2+3起始房价:¥568平均/晚酒店网站查看房价",
+      "html": "<div class=\"HotelCard_info_redesign__HeHGm HotelCard_flex_direction_column__jeHIA\" data-js=\"hotel-info\"><div class=\"HotelCard_info_section_wrapper_redesign__Kim43\"><div class=\"HotelCard_info_section_content_redesign__zUG8B\"><div class=\"HotelCard_info__header-wrapper__9FTmq\"><div class=\"HotelCard_header_redesign__Cti33 be-text-section-1 be-headline-on-light\" id=\"map-result-card-title-shacp\">上海中山公园凯悦嘉荟酒店</div></div><div class=\"RatingAndDistance_ratingAndDistance_redesign___CRNW be-text-caption Rat"
+    },
+    {
+      "selector": "[class*=\"HotelCard\" i]",
+      "text": "上海中山公园凯悦嘉荟酒店奖励类别 15.2公里+2+3",
+      "html": "<div class=\"HotelCard_info_section_wrapper_redesign__Kim43\"><div class=\"HotelCard_info_section_content_redesign__zUG8B\"><div class=\"HotelCard_info__header-wrapper__9FTmq\"><div class=\"HotelCard_header_redesign__Cti33 be-text-section-1 be-headline-on-light\" id=\"map-result-card-title-shacp\">上海中山公园凯悦嘉荟酒店</div></div><div class=\"RatingAndDistance_ratingAndDistance_redesign___CRNW be-text-caption RatingAndDistance_color_grayscale__rlhAk\"><span>奖励类别 1</span><span>5.2公里</span></div><div class=\"HotelCard_"
+    }
+  ],
+  "pageText": "略过主导航\n登录\n探索酒店\n特别优惠\n会议和活动\n忠诚顾客计划\n上海\n目的地: 上海\n日期\n2026年6月5日周五 - 2026年6月6日周六\n客房与宾客\n1 客房, 1 房客\n编辑\n36 结果\n筛选条件\n酒店货币\n推荐\n积分\n查看\n1 / 12\n上海中山公园凯悦嘉荟酒店\n奖励类别 1\n5.2公里\n+2\n起始房价:\n¥568\n平均/晚\n酒店网站\n查看房价\n1 / 50\n上海外滩茂悦大酒店\n4.5 (643)\n奖励类别 3\n2.5公里\n+6\n起始房价:\n¥1,176\n平均/晚\n酒店网站\n查看房价\n1 / 74\n上海金茂君悦大酒店\n4.5 (517)\n奖励类别 3\n3.1公里\n+7\n起始房价:\n¥1,179\n平均/晚\n酒店网站\n查看房价\n1 / 18\n上海新虹桥凯悦嘉轩酒店\n4 (18)\n奖励类别 1\n24.6公里\n+3\n起始房价:\n¥310\n平均/晚\n酒店网站\n查看房价\n1 / 30\n上海天山广场凯悦嘉轩酒店\n4 (64)\n奖励类别 1\n6.7公里\n+2\n起始房价:\n¥470\n平均/晚\n酒店网站\n查看房价\n1 / 19\n全新添加\n上海外滩逸扉酒店\n奖励类别 1\n1.9公里\n+1\n起始房价:\n¥872\n平均/晚\n酒店网站\n查看房价\n1 / 181\n上海柏悦酒店\n4.5 (240)\n奖励类别 5\n3.3公里\n+6\n起始房价:\n¥1,881\n平均/晚\n酒店网站\n查看房价\n1 / 73\n上海新天地安达仕酒店\n4.5 (333)\n奖励类别 3\n0.9公里\n+6\n起始房价:\n¥1,274\n平均/晚\n酒店网站\n查看房价\n1 / 44\n上海虹桥商务区凯悦嘉轩酒店\n4 (65)\n奖励类别 1\n15.6公里\n+2\n起始房价:\n¥607\n平均/晚\n酒店网站\n查看房价\n1 / 44\n上海五角场逸扉酒店\n奖励类别 1\n9.7公里\n+4\n起始房价:\n¥440\n平均/晚\n酒店网站\n查看房价\n1 / 24\n上海静安逸扉酒店\n奖励类别 1\n3.2公里\n+2\n起始房价:\n¥674\n平均/晚\n酒店网站\n查看房价\n1 / 16\n上海中山公园凯悦尚萃酒店\n奖励类别 2\n5.1公里\n+5\n起始房价:\n¥784\n平均/晚\n酒店网站\n查看房价\n1 / 24\n全新添加\n上海临港凯悦嘉轩酒店\n奖励类别 1\n56.5公里\n+3\n起始房价:\n¥308\n平均/晚\n酒店网站\n查看房价\n上海世博木棉花酒店\n奖励类别 2\n5.3公里\n+5\n起始房价:\n¥900\n平均/晚\n酒店网站\n查看房价\n1 / 58\n上海环球港凯悦酒店\n4.5 (105)\n奖励类别 2\n5.8公里\n+5\n起始房价:\n¥762\n平均/晚\n酒店网站\n查看房价\n1 / 43\n全新添加\n上海临港新辰国际会议中心凯悦嘉轩酒店\n奖励类别 1\n56.4公里\n+2\n起始房价:\n¥441\n平均/晚\n酒店网站\n查看房价\n1 / 43\n昆山高新凯悦嘉轩酒店\n奖励类别 1\n54.3公里\n+2\n起始房价:\n¥351\n平均/晚\n酒店网站\n查看房价\n1 / 26\n上海新虹桥凯悦嘉寓酒店\n4 (12)\n奖励类别 1\n24.6公里\n+3\n起始房价:\n¥391\n平均/晚\n酒店网站\n查看房价\n1 / 42\n上海五角场凯悦酒店\n4.5 (131)\n奖励类别 2\n8.9公里\n+5\n起始房价:\n¥756\n平均/晚\n酒店网站\n查看房价\n1 / 53\n阿丽拉上海\n奖励类别 5\n1.1公里\n+5\n起始房价:\n¥2,548\n平均/晚\n酒店网站\n查看房价\n1 / 48\n上海陆家嘴滨江中心世博园逸扉酒店\n奖励类别 1\n5.0公里\n+4\n起始房价:\n¥458\n平均/晚\n酒店网站\n查看房价\n1 / 40\n全新添加\n上海世博桐森酒店\n奖励类别 3\n5.2公里\n+4\n起始房价:\n¥1,026\n平均/晚\n酒店网站\n查看房价\n1 / 38\n上海虹桥商务区凯悦嘉寓酒店\n4 (65)\n奖励类别 1\n15.6公里\n+5\n起始房价:\n¥831\n平均/晚\n酒店网站\n查看房价\n1 / 49\n全新添加\n上海徐家汇中心安达仕酒店\n奖励类别 5\n5.7公里\n+5\n起始房价:\n¥1,677\n平均/晚\n酒店网站\n查看房价\n1 / 45\n上海嘉定凯悦酒店\n4.5 (30)\n奖励类别 1\n24.2公里\n+6\n起始房价:\n¥586\n平均/晚\n酒店网站\n查看房价\n1 / 117\n全新添加\n上海临港凯悦酒店\n奖励类别 1\n56.5公里\n+6\n起始房价:\n¥605\n平均/晚\n酒店网站\n查看房价\n1 / 64\n全新添加\n太仓南站雪世界逸扉度假酒店\n奖励类别 1\n36.7公里\n+4\n起始房价:\n¥467\n平均/晚\n酒店网站\n查看房价\n1 / 31\n上海滴水湖临港书院人家逸扉酒店\n奖励类别 1\n51.4公里\n+3\n起始房价:\n¥548\n平均/晚\n酒店网站\n查看房价\n1 / 70\n苏州凯悦酒店\n4.5 (181)\n奖励类别 1\n",
+  "priceLines": [
+    {
+      "context": "上海 | 目的地: 上海 | 日期 | 2026年6月5日周五 - 2026年6月6日周六 | 客房与宾客",
+      "index": 9,
+      "line": "2026年6月5日周五 - 2026年6月6日周六"
+    },
+    {
+      "context": "日期 | 2026年6月5日周五 - 2026年6月6日周六 | 客房与宾客 | 1 客房, 1 房客 | 编辑",
+      "index": 11,
+      "line": "1 客房, 1 房客"
+    },
+    {
+      "context": "客房与宾客 | 1 客房, 1 房客 | 编辑 | 36 结果 | 筛选条件",
+      "index": 13,
+      "line": "36 结果"
+    },
+    {
+      "context": "推荐 | 积分 | 查看 | 1 / 12 | 上海中山公园凯悦嘉荟酒店",
+      "index": 19,
+      "line": "1 / 12"
+    },
+    {
+      "context": "查看 | 1 / 12 | 上海中山公园凯悦嘉荟酒店 | 奖励类别 1 | 5.2公里",
+      "index": 21,
+      "line": "奖励类别 1"
+    },
+    {
+      "context": "1 / 12 | 上海中山公园凯悦嘉荟酒店 | 奖励类别 1 | 5.2公里 | +2",
+      "index": 22,
+      "line": "5.2公里"
+    },
+    {
+      "context": "上海中山公园凯悦嘉荟酒店 | 奖励类别 1 | 5.2公里 | +2 | 起始房价:",
+      "index": 23,
+      "line": "+2"
+    },
+    {
+      "context": "5.2公里 | +2 | 起始房价: | ¥568 | 平均/晚",
+      "index": 25,
+      "line": "¥568"
+    },
+    {
+      "context": "平均/晚 | 酒店网站 | 查看房价 | 1 / 50 | 上海外滩茂悦大酒店",
+      "index": 29,
+      "line": "1 / 50"
+    },
+    {
+      "context": "查看房价 | 1 / 50 | 上海外滩茂悦大酒店 | 4.5 (643) | 奖励类别 3",
+      "index": 31,
+      "line": "4.5 (643)"
+    }
+  ]
+}

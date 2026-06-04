@@ -1,0 +1,762 @@
+================================================================================
+凯悦 API 响应结构分析
+================================================================================
+目的地: 上海
+入住日期: 2026-06-05 → 离店日期: 2026-06-06
+共捕获 7 个 API 响应
+当前 URL: https://www.hyatt.com/search/hotels/zh-CN/%E4%B8%8A%E6%B5%B7
+页面标题: 凯悦 | 搜索结果
+
+────────────────────────────────────────────────────────────
+[0] //mboxedge38.tt.omtrdc.net/rest/v1/delivery?client=hyattcorporation&sessionId=350a97bdb5bb44c0843e326e5ffcbc53&version=2.10.2
+    数据类型: dict
+{dict} 8 keys
+  'client': (str) hyattcorporation
+  'edgeHost': (str) mboxedge38.tt.omtrdc.net
+  'execute':   {dict} 1 keys
+    'pageLoad':     {dict} 1 keys
+      'options':       [list] 1 items
+        [0]: (dict) ...
+  'id':   {dict} 2 keys
+    'marketingCloudVisitorId': (str) 21789762120564348214017027757304417655
+    'tntId': (str) 350a97bdb5bb44c0843e326e5ffcbc53.38_0
+  'prefetch':   {dict} 0 keys
+  'requestId': (str) 0ebe31c5c3dd4e6bbb0df14e14fa94b5
+  'status': (int) 200
+  'telemetryServerToken': (str) kZ8/JTuvKyAVXXrxfcYga8eXBDhEpwFbg/iDyY2OC0g=
+
+────────────────────────────────────────────────────────────
+[1] https://www.hyatt.com/jse/tms/cc/prod/public/oneTrust/06/consent/c2a45b44-87a7-45f8-a7f1-dc8a9add12cf/c2a45b44-87a7-45f8-a7f1-dc8a9add12cf.json
+    数据类型: dict
+{dict} 48 keys
+  'AuthenticatedConsent': (bool) False
+  'AuthenticatedLoggedOutConsent': (bool) False
+  'BannerRefreshAfterCallToActionEnabled': (bool) False
+  'BulkDomainCheckUrl': (str) https://cookies-data.onetrust.io/bannersdk/v1/domaingroupcheck
+  'CDNLocation': (str) https://cdn.cookielaw.org
+  'CookieSPAEnabled': (bool) False
+  'CookieSameSiteNoneEnabled': (bool) False
+  'CookieV2CSPEnabled': (bool) False
+  'DataLanguage': (str) 
+  'DisclosureCDNUrl': (str) https://cdn.cookielaw.org/vendorlist/DeviceStorageDisclosureData
+  'Domain': (str) hyatt.com
+  'DomainHashValue': (str) 
+  'EnvId': (str) app-prod
+  'GATrackAssignedCategory': (str) 
+  'GATrackToggle': (bool) False
+  'GeoRuleGroupName': (str) Hyatt.com-WoH  EU/US 2024.12
+  'GeolocationUrl': (str) https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location
+  'GoogleData':   {dict} 2 keys
+    'googleVendorListUrl': (str) https://cdn.cookielaw.org/vendorlist/googleData.json
+    'vendorListVersion': (int) 135
+  'GppData':   {dict} 1 keys
+    'cmpId': (str) 28
+  'Iab2V2Data':   {dict} 11 keys
+    'cmpId': (str) 28
+    'cmpVersion': (str) 1
+    'consentLanguage': (NoneType) None
+    'consentScreen': (str) 1
+    'cookieVersion': (str) 1
+    'createdTime': (str) 2026-03-18T21:23:11.846313449
+    'encodingType': (str) 0
+    'globalVendorListUrl': (str) https://cdn.cookielaw.org/vendorlist/iab2V2Data.json
+    'maxVendorId': (int) 0
+    'updatedTime': (str) 2026-03-18T21:23:11.846320465
+    'vendorListVersion': (int) 0
+  'IabData':   {dict} 11 keys
+    'cmpId': (str) 28
+    'cmpVersion': (str) 1
+    'consentLanguage': (NoneType) None
+    'consentScreen': (str) 1
+    'cookieVersion': (str) 1
+    'createdTime': (str) 2026-03-18T21:23:11.636557954
+    'encodingType': (str) 0
+    'globalVendorListUrl': (str) https://cdn.cookielaw.org/vendorlist/iabData.json
+    'maxVendorId': (int) 0
+    'updatedTime': (str) 2026-03-18T21:23:11.636575059
+    'vendorListVersion': (int) 0
+  'IabV2Data':   {dict} 11 keys
+    'cmpId': (str) 28
+    'cmpVersion': (str) 1
+    'consentLanguage': (NoneType) None
+    'consentScreen': (str) 1
+    'cookieVersion': (str) 1
+    'createdTime': (str) 2026-03-18T21:23:11.748636018
+    'encodingType': (str) 0
+    'globalVendorListUrl': (str) https://cdn.cookielaw.org/vendorlist/iab2Data.json
+    'maxVendorId': (int) 0
+    'updatedTime': (str) 2026-03-18T21:23:11.748643082
+    'vendorListVersion': (int) 0
+  'IsSuppressBanner': (bool) False
+  'IsSuppressPC': (bool) True
+  'LanguageDetectionByHtml': (bool) True
+  'LanguageDetectionEnabled': (bool) True
+  'MobileSDK': (bool) False
+  'MultiVariantTestingEnabled': (bool) False
+  'OptanonDataJSON': (str) c2a45b44-87a7-45f8-a7f1-dc8a9add12cf
+  'PartitionedCookieEnabled': (bool) False
+  'PublisherCC': (str) US
+  'RemoteActionsEnabled': (bool) False
+  'RootDomainConsentEnabled': (bool) False
+  'RootDomainUrl': (str) 
+  'RuleSet':   [list] 3 items
+    [0]:     {dict} 18 keys
+      'BannerPushesDown': (bool) False
+      'Conditions':       [list] 0 items
+      'Countries':       [list] 0 items
+      'Default': (bool) False
+      'EnableJWTAuthForKnownUsers': (bool) False
+      'GCEnable': (bool) False
+      'Global': (bool) False
+      'Id': (str) 01959054-2f1c-76f8-8893-f696fa8bc105
+      'IsGPPEnabled': (bool) False
+      'LanguageSwitcherPlaceholder':       {dict} 12 keys
+        'de': (str) ...
+        'default': (str) ...
+        'es': (str) ...
+        'fr': (str) ...
+        'ja': (str) ...
+        'ko': (str) ...
+        'pt': (str) ...
+        'ru': (str) ...
+        'zh-cn': (str) ...
+        'zh-hans': (str) ...
+        'zh-hant': (str) ...
+        'zh-hk': (str) ...
+      'Name': (str) States
+      'States':       {dict} 1 keys
+        'us': (list) ...
+      'TemplateName': (str) Hyatt.com States 2025.03
+      'TestEndTime': (NoneType) None
+      'Type': (str) GDPR
+      'UseGoogleVendors': (bool) False
+      'VariantEnabled': (bool) False
+      'Variants':       [list] 0 items
+  'SEOOptimization': (bool) False
+  'ScriptDynamicLoadEnabled': (bool) False
+  'ScriptType': (str) LOCAL
+  'SessionTrackingUrl': (str) https://cookies-data.onetrust.io/cfw/cmp/v1/session
+  'SkipGeolocation': (bool) False
+  'SubDomainEnabled': (bool) False
+  'TenantFeatures':   {dict} 19 keys
+    'ConsentStoreConsentStrings': (bool) True
+    'CookieV2AssignTemplateRule': (bool) True
+    'CookieV2BannerFocus': (bool) True
+    'CookieV2BannerLogo': (bool) True
+    'CookieV2GCMDMA': (bool) True
+    'CookieV2GPC': (bool) True
+    'CookieV2GPP': (bool) True
+    'CookieV2GeneralVendors': (bool) True
+    'CookieV2GeolocationJsonApi': (bool) True
+    'CookieV2MicrosoftUET': (bool) True
+    'CookieV2NewConsentReceiptAPI': (bool) True
+    'CookieV2RejectAll': (bool) True
+    'CookieV2RemoveSettingsIcon': (bool) True
+    'CookieV2SkipCategory': (bool) True
+    'CookieV2TCF21': (bool) True
+    'CookieV2TargetedTemplates': (bool) True
+    'CookiesV2TCF2.3Adoption': (bool) True
+    'MobileAuthenticatedConsents': (bool) True
+    'features.cmp-amazon-consent-Signal': (bool) True
+  'TenantGuid': (str) 9c6a75e1-7924-4576-b3ba-d5ec88c9ad5e
+  'UseV2': (bool) True
+  'Version': (str) 202602.1.0
+  'WebFormIntegrationEnabled': (bool) False
+  'WebFormSrcUrl': (str) 
+  'WebFormWorkerUrl': (str) 
+
+────────────────────────────────────────────────────────────
+[2] https://www.hyatt.com/jse/tms/cc/prod/public/oneTrust/06/consent/c2a45b44-87a7-45f8-a7f1-dc8a9add12cf/01959054-2d30-727f-8403-e3ea7ff00652/zh-cn.json
+    数据类型: dict
+{dict} 5 keys
+  'CommonData':   {dict} 96 keys
+    'AllowHostOptOut': (bool) False
+    'BAnimation': (str) Slide_In
+    'BCategoryContainerColor': (str) #F9F9FC
+    'BCategoryStyle': (str) Checkbox
+    'BCategoryStyleColor': (str) #3860BE
+    'BConsentPurposesText': (str) 同意目的
+    'BConsentText': (str) 同意
+    'BContinueColor': (str) #0072CE
+    'BFeaturesText': (str) 功能
+    'BFocusBorderColor': (str) #005090
+    'BLegitInterestText': (str) 合法权益
+    'BLegitimateInterestPurposesText': (str) 正当利益目的
+    'BLineBreakColor': (str) #E9E9E9
+    'BSaveBtnColor': (str) #346E4A
+    'BSpecialFeaturesText': (str) 特殊功能
+    'BSpecialPurposesText': (str) 特殊目的
+    'BackgroundColor': (str) #FFFFFF
+    'BannerAccordionBackgroundColor': (str) #E9E9E9
+    'BannerCustomCSS': (str) #onetrust-consent-sdk {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-s
+    'BannerExternalLinksLogo': (str) 
+    'BannerLinksTextColor': (str) #005090
+    'BannerMPButtonColor': (str) #FFFFFF
+    'BannerMPButtonTextColor': (str) #005090
+    'BannerRequireExternalLinks': (bool) False
+    'BannerRequireExternalLinksCustomLogo': (bool) False
+    'BnrLogo': (str) 
+    'ButtonColor': (str) #005090
+    'ButtonTextColor': (str) #FFFFFF
+    'ConsentIntegration':     {dict} 11 keys
+      'ATTReasonID': (str) 1e54821d-772a-4cfb-896a-0c5dd427c125
+      'AnonymousConsentApi': (str) https://privacyportal.onetrust.com/request/v1/consentreceipts/anonymous
+      'CROConsentApi': (str) https://privacyportal.onetrust.com/request/v1/consentreceipts/cro
+      'ConsentApi': (str) https://privacyportal.onetrust.com/request/v1/consentreceipts
+      'DNTReasonID': (str) a7e736b4-eacf-4b38-9a23-6f0c451eb316
+      'DefaultAnonymousIdentifier': (str) Cookie Unique Id
+      'DefaultIdentifier': (str) Cookie Unique Id
+      'EnableJWTAuthForKnownUsers': (bool) False
+      'GPCReasonID': (str) f1cbc86a-1d6a-4dce-ba51-766db76427b8
+      'IdentifiedReceiptsAllowed': (bool) False
+      'RequestInformation': (str) eyJhbGciOiJSUzUxMiJ9.eyJvdEp3dFZlcnNpb24iOjEsInByb2Nlc3NJZCI6ImQ5N2UzY2M4LThlMzAtNGYyMC05ZjY0LTVjYjYyY2VhZDk5NiIsInByb2N
+    'CookieListCustomCss': (str) 
+    'CookieListGroupNameColor': (str) #696969
+    'CookieListPrimaryColor': (str) #696969
+    'CookieListTableHeaderBackgroundColor': (str) #F8F8F8
+    'CookieListTableHeaderColor': (str) #696969
+    'CookieListTitleColor': (str) #696969
+    'CookiePersistentLogo': (str) https://cdn.cookielaw.org/logos/static/ot_persistent_cookie_icon.png
+    'CookiesV2NewCookiePolicy': (bool) True
+    'GeoRuleGroupName': (str) Hyatt.com-WoH  EU/US 2024.12
+    'GeoRuleName': (str) Global
+    'IabLegalTextUrl': (str) https://tcf.cookiepedia.co.uk
+    'IabThirdPartyCookieUrl': (str) cookies.onetrust.mgr.consensu.org
+    'LegacyBannerLayout': (str) default_flat_bottom_two_button_black
+    'OTCloseBtnLogo': (str) https://cdn.cookielaw.org/logos/static/ot_close.svg
+    'OTExternalLinkLogo': (str) https://cdn.cookielaw.org/logos/static/ot_external_link.svg
+    'OTGuardLogo': (str) https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg
+    'OTSpriteLogo': (NoneType) None
+    'OneTrustFooterLogo': (str) https://cdn.cookielaw.org/logos/static/powered_by_logo.svg
+    'OptanonCookieDomain': (str) hyatt.com
+    'OptanonGroupIdFunctionalityCookies': (str) C0003
+    'OptanonGroupIdPerformanceCookies': (str) C0002
+    'OptanonGroupIdSocialCookies': (str) C0005
+    'OptanonGroupIdTargetingCookies': (str) C0004
+    'OptanonHideAcceptButton': (str) 
+    'OptanonHideCookieSettingButton': (str) 
+    'OptanonLogo': (str) https://cdn.cookielaw.org/logos/9c6a75e1-7924-4576-b3ba-d5ec88c9ad5e/18e5007a-61d9-4143-b957-2725bf5fc1ba/4e1cf80f-402d-
+    'OptanonStaticContentLocation': (str) 
+    'OptanonStyle': (str) modern
+    'PCCListCategory': (str) 类别
+    'PCCListDescription': (str) 说明
+    'PCCListDuration': (str) 持续时间
+    'PCCListHost': (str) 主机
+    'PCCListName': (str) 名称
+    'PCCListType': (str) 类型
+    'PCContinueColor': (str) #005090
+    'PCCustomCSS': (str) 
+    'PCDialogClose': (str) [“对话已关闭”]
+    'PCFocusBorderColor': (str) #005090
+    'PCFooterCookieProLogoUrl': (NoneType) None
+    'PCFooterLogoUrl': (str) https://www.onetrust.com/products/cookie-consent/
+    'PCShowCookieCategory': (bool) False
+    'PCShowCookieDescription': (bool) False
+    'PCShowCookieDuration': (bool) False
+    'PCShowCookieHost': (bool) False
+    'PCShowCookieType': (bool) False
+    'PCenterExpandToViewText': (str) 
+    'PcAccordionBackgroundColor': (str) #f6f6f6
+    'PcBackgroundColor': (str) #FFFFFF
+    'PcButtonColor': (str) #005090
+    'PcButtonTextColor': (str) #FFFFFF
+    'PcEnableToggles': (bool) False
+    'PcLegIntButtonColor': (str) #FFFFFF
+    'PcLegIntButtonTextColor': (str) #4D4D4D
+    'PcLinksTextColor': (str) #005090
+    'PcMenuColor': (str) #F4F4F4
+    'PcMenuHighLightColor': (str) #FFFFFF
+    'PcTextColor': (str) #282828
+    'ShowBannerAcceptButton': (bool) True
+    'ShowBannerCookieSettings': (bool) True
+    'ShowCookieList': (bool) False
+    'ShowSubGroupCookies': (bool) False
+    'TTLGroupByTech': (bool) False
+    'TTLShowTechDesc': (bool) False
+    'TemplateName': (str) Hyatt.com Global 2025.03
+    'TextColor': (str) #282828
+    'UseRTL': (bool) False
+    'pcenterContinueWoAcceptLinkColor': (str) #005090
+  'DomainData':   {dict} 319 keys
+    'ACMData':     {dict} 2 keys
+      'Enabled': (bool) False
+      'StorageTypes':       {dict} 2 keys
+        'ad_storage': (str) ...
+        'user_data': (str) ...
+    'ATTOptOutNoteText': (str) Opted out due to ATT signal.
+    'AboutCookiesText': (str) 您的隐私
+    'AboutLink': (str) https://www.hyatt.com/zh-CN/info/privacy-policy
+    'AboutText': (str) 如需了解更多信息，请查看我们的隐私政策。
+    'AcceptAllCookies': (bool) False
+    'ActiveText': (str) 活动状态
+    'AddLinksToCookiepedia': (bool) False
+    'AdvancedAnalyticsCategory': (str) C0001
+    'AlertAllowCookiesText': (str) 关闭
+    'AlertCloseText': (str) 关闭
+    'AlertLayout': (str) bottom
+    'AlertMoreInfoText': (str) Cookies 设置
+    'AlertMoreInfoTextDialog': (str) Cookies 设置, 打开首选项中心对话框
+    'AlertNoticeText': (str) 本网站使用 Cookies 和其他技术来分析网络流量、定制个性化内容和广告、记录会话并优化我们的网站和服务。继续使用本网站，<a href="https://www.hyatt.com/zh-CN/info/privacy-policy">
+    'AllowAllText': (str) 保存设置
+    'AlwaysActiveText': (str) 始终处于活动状态
+    'AlwaysInactiveText': (str) 始终不活动
+    'AmazonConsentSrcUrl': (str) https://c.amazon-adsystem.com/aat/amzn-consent.js
+    'AriaClosePreferences': (str) 关闭偏好
+    'AriaDescribedBy': (str) 需要处理，选择始终可用。
+    'AriaOpenPreferences': (str) 打开偏好
+    'AriaPrivacy': (str) 隐私
+    'BCloseButtonType': (str) Icon
+    'BContinueText': (str) 继续但不接受
+    'BCookiePolicyLinkScreenReader': (str) 有关您的隐私的更多信息, 在新窗口中打开
+    'BImprintLinkScreenReader': (str) 法律信息, 在新窗口中打开
+    'BInitialFocus': (bool) True
+    'BInitialFocusLinkAndButton': (bool) False
+    'BNoCursorFocus': (bool) False
+    'BOptOutSignalText': (str) 
+    'BOptOutSignalTextAfterConsent': (str) 
+    'BRegionAriaLabel': (str) 饼干横幅
+    'BRejectConsentType': (str) ObjectToLI
+    'BSaveBtnText': (str) 保存选择
+    'BShowImprintLink': (bool) False
+    'BShowOptOutSignal': (bool) False
+    'BShowPolicyLink': (bool) False
+    'BShowSaveBtn': (bool) True
+    'BannerAdditionalDescPlacement': (str) AfterDescription
+    'BannerAdditionalDescription': (str) 
+    'BannerBPOFirstPosition': (str) COOKIE_SETTINGS
+    'BannerBPOFourthPosition': (NoneType) None
+    'BannerBPOSecondPosition': (str) REJECT_ALL
+    'BannerBPOThirdPosition': (str) ACCEPT_ALL
+    'BannerCloseButtonText': (str) 关闭
+    'BannerDPDDescription': (NoneType) None
+    'BannerDPDDescriptionFormat': (NoneType) None
+    'BannerDPDTitle': (NoneType) None
+    'BannerFeatureDescription': (str) 
+    'BannerFeatureTitle': (str) 
+    'BannerFocus': (bool) True
+    'BannerIABPartnersLink': (str) 
+    'BannerInformationDescription': (str) 
+    'BannerInformationTitle': (str) 
+    'BannerNonIABVendorListText': (str) 
+    'BannerPosition': (str) bottom
+    'BannerPurposeDescription': (str) 
+    'BannerPurposeTitle': (str) 
+    'BannerPushesDownPage': (bool) False
+    'BannerRejectAllButtonText': (str) 
+    'BannerRelativeFontSizesToggle': (bool) False
+    'BannerSettingsButtonDisplayLink': (bool) True
+    'BannerShowRejectAllButton': (bool) False
+    'BannerTitle': (str) 
+    'BnrLogoAria': (str) 公司徽标
+    'CanGenerateNotGivenReceipts': (bool) True
+    'CategoriesText': (str) Cookie 子群
+    'Center': (bool) True
+    'CenterRounded': (bool) False
+    'ChoicesBanner': (bool) False
+    'CloseShouldAcceptAllCookies': (bool) False
+    'CloseText': (str) 关闭偏好中心
+    'ConfirmText': (str) 全部允许
+    'ConsentModel': (str) opt-out
+    'CookieFirstPartyText': (str) 第一方
+    'CookieListDescription': (str) Cookie 是少量数据（文本文件），当用户访问网站时，网站要求浏览器将 Cookie 存储在您的设备中以记住关于您的信息，如语言偏好或登录信息。这类 Cookie 由我们设定，称为第一方 Cookie。我们还使用了第三方 Cookie，其
+    'CookieListTitle': (str) Cookie 列表
+    'CookieSettingButtonText': (str) Cookies 中心
+    'CookieThirdPartyText': (str) 第三者
+    'CookiesDescText': (str) 描述
+    'CookiesText': (str) Cookie
+    'CookiesUsedText': (str) Cookie 已使用
+    'CustomJs': (str) 
+    'DNTOptOutNoteText': (str) Opted out due to DNT signal.
+    'Flat': (bool) True
+    'FloatingFlat': (bool) False
+    'FloatingRounded': (bool) False
+    'FloatingRoundedCorner': (bool) False
+    'FloatingRoundedIcon': (bool) False
+    'ForceConsent': (bool) False
+    'GCAdPersonalization': (str) C0004
+    'GCAdStorage': (str) C0004
+    'GCAdUserData': (str) C0004
+    'GCAnalyticsStorage': (str) C0002
+    'GCEnable': (bool) False
+    'GCFunctionalityStorage': (str) DNAC
+    'GCPersonalizationStorage': (str) DNAC
+    'GCRedactEnable': (bool) False
+    'GCSecurityStorage': (str) DNAC
+    'GCWaitTime': (int) 0
+    'GPCOptOutNoteText': (str) Opted out due to GPC signal.
+    'GPPPurposes':     {dict} 33 keys
+      'BiometricCID': (str) 
+      'CommunicationCID': (str) 
+      'ConsumerHealthCID': (str) 
+      'CrimeVictimCID': (str) 
+      'GeneticCID': (str) 
+      'GeolocationCID': (str) 
+      'HealthCID': (str) 
+      'ImmigrationCID': (str) 
+      'KnownChildProcessAge16To17CID': (str) 
+      'KnownChildProcessAge16To18CID': (str) 
+      'KnownChildProcessBelowAge13CID': (str) 
+      'KnownChildProcessBetweenAge13To16CID': (str) 
+      'KnownChildProcessBetweenAge16To18CID': (str) 
+      'KnownChildProcessCID': (str) 
+      'KnownChildSellAge16To17CID': (str) 
+      'KnownChildSellAge16To18CID': (str) 
+      'KnownChildSellPICID': (str) 
+      'KnownChildSharePICID': (str) 
+      'NationalOriginCID': (str) 
+      'PDCAboveAgeCID': (str) 
+      'PDCBelowAgeCID': (str) 
+      'PersonalDataCID': (str) 
+      'RREPInfoCID': (str) 
+      'RaceCID': (str) 
+      'ReligionCID': (str) 
+      'SaleOptOutCID': (str) 
+      'SensitivePICID': (str) 
+      'SensitiveSICID': (str) 
+      'SexualOrientationCID': (str) 
+      'SharingOptOutCID': (str) 
+      'TargetedAdvertisingOptOutCID': (str) 
+      'TransgenderCID': (str) 
+      'UnionMembershipCID': (str) 
+    'GeneralVendors':     [list] 0 items
+    'GlobalRestrictionEnabled': (bool) False
+    'GlobalRestrictions':     {dict} 0 keys
+    'Groups':     [list] 5 items
+      [0]:       {dict} 32 keys
+        'AlwaysShowCategory': (bool) ...
+        'CustomGroupId': (str) ...
+        'DescriptionLegal': (str) ...
+        'FirstPartyCookies': (list) ...
+        'GeneralVendorsIds': (list) ...
+        'GroupDescription': (str) ...
+        'GroupDescriptionOTT': (str) ...
+        'GroupId': (str) ...
+        'GroupName': (str) ...
+        'GroupNameMobile': (str) ...
+        'GroupNameOTT': (str) ...
+        'HasConsentOptOut': (bool) ...
+        'HasLegIntOptOut': (bool) ...
+        'Hosts': (list) ...
+        'IabIllustrations': (list) ...
+        'IsDntEnabled': (bool) ...
+        'IsGpcEnabled': (bool) ...
+        'IsIabPurpose': (bool) ...
+        'OptanonGroupId': (str) ...
+        'Order': (str) ...
+        'Parent': (str) ...
+        'PurposeId': (str) ...
+        'ShowInPopup': (bool) ...
+        'ShowInPopupNonIAB': (bool) ...
+        'ShowSDKListLink': (bool) ...
+        'ShowSubGroupDescription': (bool) ...
+        'ShowSubgroup': (bool) ...
+        'ShowSubgroupToggle': (bool) ...
+        'Status': (str) ...
+        'TrackingTech': (NoneType) ...
+        'Type': (str) ...
+        'VendorServices': (NoneType) ...
+    'HasScriptArchive': (bool) False
+    'IABDataCategories':     [list] 0 items
+    'IABGroupsPrefixData': (NoneType) None
+    'IabType': (str) 
+    'InactiveText': (str) 非活动状态
+    'IsConsentLoggingEnabled': (bool) True
+    'IsGPPDataProcessingApplicable': (bool) False
+    'IsGPPEnabled': (bool) False
+    'IsGPPKnownChildApplicable': (bool) False
+    'IsIabEnabled': (bool) False
+    'IsIabThirdPartyCookieEnabled': (bool) False
+    'IsLifespanEnabled': (bool) False
+    'IsMSPAEnabled': (bool) False
+    'IsRequireSignatureEnabled': (bool) False
+    'IsShowAlwaysActiveText': (bool) True
+    'Language':     {dict} 1 keys
+      'Culture': (str) zh-CN
+    'LastReconsentDate': (NoneType) None
+    'LegIntSettings': (NoneType) None
+    'LifespanDurationText': (str) 
+    'LifespanText': (str) 寿命
+    'LifespanTypeText': (str) 会议
+    'List': (bool) False
+    'MCMData':     {dict} 2 keys
+      'Enabled': (bool) False
+      'StorageTypes':       {dict} 2 keys
+        'ad_storage': (str) ...
+        'analytics_storage': (str) ...
+    'MSPAOptionMode': (str) 
+    'MainInfoText': (str) 当您访问网站时，它通常会以 Cookies 的形式在您的浏览器上存储或检索信息。这些信息可能包括您本人、您的偏好或者您的设备信息，可以为您提供更加个性化的网络体验。
+<br /><br />
+在访问我们的网站时，您可以选择禁用某些类型的 C
+    'MainText': (str) Cookies 中心
+    'NewVendorsInactiveEnabled': (bool) False
+    'NextPageAcceptAllCookies': (bool) False
+    'NextPageCloseBanner': (bool) False
+    'NoBanner': (bool) False
+    'OnClickAcceptAllCookies': (bool) False
+    'OnClickCloseBanner': (bool) False
+    'OverriddenVendors':     {dict} 0 keys
+    'OverridenGoogleVendors': (NoneType) None
+    'PCAccordionStyle': (str) Caret
+    'PCActiveText': (str) 活动状态
+    'PCAllowToggleLbl': (str) 允许
+    'PCBPOFirstPosition': (str) ACCEPT_ALL
+    'PCBPOSecondPosition': (str) REJECT_ALL
+    'PCBPOThirdPosition': (str) SAVE_PREFERENCE
+    'PCCategoryStyle': (str) Toggle
+    'PCCloseButtonType': (str) Icon
+    'PCContinueText': (str) 继续但不接受
+    'PCCookieListFiltersText': (str) Cookie 列表过滤器
+    'PCCookiePolicyLinkScreenReader': (str) 如需了解更多信息，请查看我们的隐私政策。, 在新窗口中打开
+    'PCCookiePolicyText': (str) 查看隐私政策
+    'PCCookiesLabel': (str) Cookie
+    'PCDoubleOptInSignalCancelText': (str) 
+    'PCDoubleOptInSignalConfirmText': (str) 
+    'PCDoubleOptInSignalDescription': (str) 
+    'PCDoubleOptInSignalText': (str) 
+    'PCFirstPartyCookieListText': (str) 第一方 Cookie
+    'PCGeneralVendorsPolicyText': (str) 查看隐私政策
+    'PCGoogleVendorsText': (str) Google 供应商
+    'PCGrpDescLinkPosition': (NoneType) None
+    'PCGrpDescType': (NoneType) None
+    'PCHostNotFound': (str) 没有匹配任何主机
+    'PCIABVendorLegIntClaimText': (str) View Legitimate Interest Claim
+    'PCIABVendorsText': (str) IAB 供应商
+    'PCIllusText': (str) 插图
+    'PCInactiveText': (str) 非活动状态
+    'PCLifeSpanSecs': (str) 几秒钟
+    'PCLifeSpanWk': (str) 星期
+    'PCLifeSpanWks': (str) 周
+    'PCLifeSpanYr': (str) 年
+    'PCLifeSpanYrs': (str) 年
+    'PCLocalStorageDurationText': (str) 永恒的
+    'PCLocalStorageLabel': (str) 本地存储
+    'PCLogoScreenReader': (str) 公司徽标
+    'PCOpensCookiesDetailsAlert': (str) 按钮打开 Cookie 详细信息窗口
+    'PCOpensVendorDetailsAlert': (str) 按钮打开供应商详细信息窗口
+    'PCOptOutSignalText': (str) 
+    'PCOptOutSignalTextAfterConsent': (str) 
+    'PCRegionAriaLabel': (str) 偏好中心
+    'PCRequireSignatureConfirmBtnText': (str) 确认
+    'PCRequireSignatureFieldLabel': (str) 電子郵件
+    'PCRequireSignatureHeaderDesc': (str) 由于以下原因，需要额外的同意授权：
+    'PCRequireSignatureHeaderText': (str) 需要授权
+    'PCRequireSignatureHelpText': (str) 必须填写此字段才能同意此类别。
+    'PCRequireSignatureRejectBtnText': (str) 拒绝
+    'PCSessionStorageDurationText': (str) 会议
+    'PCSessionStorageLabel': (str) 会话存储[s]
+    'PCShowAlwaysActiveToggle': (bool) True
+    'PCShowConsentLabels': (bool) True
+    'PCShowDoubleOptInSignal': (bool) False
+    'PCShowOptOutSignal': (bool) False
+    'PCShowPersistentCookiesHoverButton': (bool) False
+    'PCShowTrackingTech': (bool) False
+    'PCTechDetailsAriaLabel': (str) 技术列表按钮可打开跟踪技术列表菜单
+    'PCTechDetailsText': (str) 技术列表
+    'PCTechNotFound': (str) 没有匹配任何技术
+    'PCTemplateUpgrade': (bool) True
+    'PCTrackingTechTitle': (str) 技术列表
+    'PCVLSDomainsUsed': (str) 使用的域名
+    'PCVLSUse': (str) 使用
+    'PCVListDataDeclarationText': (str) 数据声明
+    'PCVListDataRetentionText': (str) 数据保留
+    'PCVListStdRetentionText': (str) 标准保留
+    'PCVSAddressText': (NoneType) None
+    'PCVSAllowAllText': (NoneType) None
+    'PCVSCategoryView': (bool) False
+    'PCVSCookiePolicyLinkText': (NoneType) None
+    'PCVSDPOEmailText': (NoneType) None
+    'PCVSDPOLinkText': (NoneType) None
+    'PCVSDefaultCategoryText': (NoneType) None
+    'PCVSDefaultDescriptionText': (NoneType) None
+    'PCVSEnable': (bool) False
+    'PCVSExpandCategory': (bool) False
+    'PCVSExpandGroup': (bool) False
+    'PCVSLegalBasisText': (NoneType) None
+    'PCVSListTitle': (NoneType) None
+    'PCVSNameText': (NoneType) None
+    'PCVSOptOut': (bool) False
+    'PCVSOptOutLinkText': (NoneType) None
+    'PCVSParentCompanyText': (NoneType) None
+    'PCVSPrivacyPolicyLinkText': (NoneType) None
+    'PCVendorFullLegalText': (NoneType) None
+    'PCVendorNotFound': (str) 与任何供应商均不匹配
+    'PCVendorsCountFeatureText': (str) [VENDOR_NUMBER] 个合作伙伴可以使用此功能
+    'PCVendorsCountSpcFeatureText': (str) [VENDOR_NUMBER] 个合作伙伴可以使用此特殊功能
+    'PCVendorsCountSpcPurposeText': (str) [VENDOR_NUMBER] 个合作伙伴可以使用此特殊用途
+    'PCVendorsCountText': (str) [VENDOR_NUMBER] 个合作伙伴可以使用此用途
+    'PCViewCookiesText': (str) 查看 Cookie
+    'PCenterAllowAllConsentText': (str) 同意全部
+    'PCenterAllowVendorOptout': (bool) True
+    'PCenterApplyFiltersAriaLabel': (str) 应用过滤器
+    'PCenterApplyFiltersText': (str) 应用
+    'PCenterBackText': (str) 返回偏好中心
+    'PCenterCancelFilterAriaLabel': (str) 取消过滤应用
+    'PCenterCancelFiltersText': (str) 取消
+    'PCenterClearFiltersAriaLabel': (str) 清除筛选条件
+    'PCenterClearFiltersText': (str) 清除过滤器
+    'PCenterConsentText': (str) 同意
+    'PCenterCookieCategoriesAriaLabel': (str) Cookie 类别
+    'PCenterCookieListFilterAria': (str) 筛选
+    'PCenterCookieListSearch': (str) 搜索...
+    'PCenterCookieSearchAriaLabel': (str) Cookie 列表搜索
+    'PCenterCookiesListText': (str) Cookie 列表
+    'PCenterDynamicRenderingEnable': (bool) False
+    'PCenterEnableAccordion': (bool) False
+    'PCenterFilterAppliedAria': (str) 应用
+    'PCenterFilterClearedAria': (str) 过滤器已清除
+    'PCenterFilterText': (str) 筛选
+    'PCenterGeneralVendorThirdPartyCookiesText': (str) 查看供应商详细信息
+    'PCenterGeneralVendorsText': (str) 其他供应商
+    'PCenterImprintLinkScreenReader': (str) 
+    'PCenterImprintLinkText': (str) 
+    'PCenterImprintLinkUrl': (str) 
+    'PCenterLegIntColumnHeader': (str) 合法权益
+    'PCenterLegitInterestText': (str) 合法权益
+    'PCenterRejectAllButtonText': (str) 
+    'PCenterSelectAllVendorsText': (str) 选择所有供应商
+    'PCenterShowRejectAllButton': (bool) False
+    'PCenterToggleActiveColor': (str) #468254
+    'PCenterToggleInActiveColor': (str) #767676
+    'PCenterUseGeneralVendorsToggle': (bool) False
+    'PCenterUserIdDescriptionText': (str) 
+    'PCenterUserIdNotYetConsentedText': (str) 
+    'PCenterUserIdTimestampTitleText': (str) 
+    'PCenterUserIdTitleText': (str) 
+    'PCenterVendorListDescText': (str) 
+    'PCenterVendorListDisclosure': (str) 设备存储披露
+    'PCenterVendorListFilterAria': (str) 筛选
+    'PCenterVendorListLifespan': (str) 寿命
+    'PCenterVendorListLifespanDay': (str) 日
+    'PCenterVendorListLifespanDays': (str) 天
+    'PCenterVendorListLifespanMonth': (str) 月
+    'PCenterVendorListLifespanMonths': (str) 几个月
+    'PCenterVendorListLinkAriaLabel': (str) 
+    'PCenterVendorListLinkText': (str) 
+    'PCenterVendorListNonCookieUsage': (str) 该供应商除了使用 Cookie 外，还使用其他存储方式或访问信息的方法。
+    'PCenterVendorListScreenReader': (str) 供应商详细信息按钮可打开供应商列表菜单
+    'PCenterVendorListSearch': (str) 搜索供应商
+    'PCenterVendorListStorageDomain': (str) 域
+    'PCenterVendorListStorageIdentifier': (str) 标识符
+    'PCenterVendorListStoragePurposes': (str) 目的
+    'PCenterVendorListStorageType': (str) 类型
+    'PCenterVendorListTitle': (NoneType) None
+    'PCenterVendorSearchAriaLabel': (str) 供应商列表搜索
+    'PCenterVendorsListText': (str) 供应商列表
+    'PCenterViewPrivacyPolicyText': (str) 查看隐私政策
+    'Panel': (bool) False
+    'Popup': (bool) False
+    'PreferenceCenterConfirmText': (str) 保存选择
+    'PreferenceCenterManagePreferencesText': (str) 管理许可偏好
+    'PreferenceCenterMoreInfoScreenReader': (str) 在新窗口中打开
+    'PreferenceCenterPosition': (str) default
+    'PublisherCC': (str) US
+    'ReconsentFrequencyDays': (int) 365
+    'RequireSignatureCID': (str) 
+    'ScrollAcceptAllCookies': (bool) False
+    'ScrollCloseBanner': (bool) False
+    'ShowAlertNotice': (bool) True
+    'ShowPreferenceCenterCloseButton': (bool) True
+    'Tab': (bool) False
+    'ThirdPartyCookieListText': (str) Cookie 详细信息
+    'UseGPPUSNational': (bool) True
+    'UseGoogleVendors': (bool) False
+    'UseNonStandardStacks': (bool) False
+    'VendorConsentModel': (str) opt-out
+    'VendorLevelOptOut': (bool) False
+    'VendorListText': (str) IAB 供应商名单
+    'Vendors':     [list] 0 items
+    'pccloseButtonType': (str) Icon
+    'pccontinueWithoutAcceptText': (str) 继续但不接受
+    'pclifeSpanSecs': (str) 几秒钟
+    'pclifeSpanWk': (str) 星期
+    'pclifeSpanWks': (str) 周
+    'pclifeSpanYr': (str) 年
+    'pclifeSpanYrs': (str) 年
+    'publisher':     {dict} 1 keys
+      'restrictions':       {dict} 0 keys
+    'showBannerCloseButton': (bool) False
+  'MobileData': (NoneType) None
+  'NtfyConfig':   {dict} 9 keys
+    'CSButton':     {dict} 4 keys
+      'Align': (str) center
+      'BdrColor': (str) #1276CE
+      'BgColor': (str) #1276CE
+      'Color': (str) #FFFFFF
+    'CSLink':     {dict} 2 keys
+      'Align': (str) center
+      'Color': (str) #1276CE
+    'CSTxt': (str) Cookie 设置
+    'CSType': (str) BUTTON
+    'Complete':     {dict} 12 keys
+      'BdrColor': (str) #FFFFFF
+      'BgColor': (str) #FFFFFF
+      'CloseAria': (str) 关闭
+      'Desc': (str) 已同步
+      'DescAlign': (str) left
+      'DescColor': (str) #696969
+      'IconBgColor': (str) #6CC04A
+      'ShowClose': (bool) True
+      'ShowIcon': (bool) True
+      'Title': (str) Cookie 偏好
+      'TitleAlign': (str) left
+      'TitleColor': (str) #696969
+    'NtfyDuration': (int) 5
+    'ShowCS': (bool) True
+    'ShowNtfy': (bool) False
+    'Sync':     {dict} 12 keys
+      'BdrColor': (str) #FFFFFF
+      'BgColor': (str) #FFFFFF
+      'CloseAria': (str) 关闭
+      'Desc': (str) 同步中...
+      'DescAlign': (str) left
+      'DescColor': (str) #696969
+      'IconBgColor': (str) #1276CE
+      'ShowClose': (bool) True
+      'ShowIcon': (bool) True
+      'Title': (str) Cookie 偏好
+      'TitleAlign': (str) left
+      'TitleColor': (str) #696969
+  'OTTData': (NoneType) None
+
+────────────────────────────────────────────────────────────
+[3] https://www.hyatt.com/jse/tms/cc/prod/public/oneTrust/06/scripttemplates/202602.1.0/assets/otFlat.json
+    数据类型: dict
+{dict} 3 keys
+  'css': (str) #onetrust-banner-sdk{box-shadow:0 0 18px rgba(0,0,0,.2)}#onetrust-banner-sdk.otFlat{position:fixed;z-index:2147483645;bo
+  'html': (str) PGRpdiBpZD0ib25ldHJ1c3QtYmFubmVyLXNkayIgY2xhc3M9Im90RmxhdCI+PGRpdiByb2xlPSJkaWFsb2ciPjxkaXYgY2xhc3M9Im90LXNkay1jb250YWlu
+  'name': (str) otFlat
+
+────────────────────────────────────────────────────────────
+[4] https://www.hyatt.com/search/hotels/api/cookies
+    数据类型: dict
+{dict} 1 keys
+  'success': (bool) True
+
+────────────────────────────────────────────────────────────
+[5] https://so8.hyatt.com/b/ss/hyhyattcom/10/JS-2.6.0/s9639965325575
+    数据类型: dict
+{dict} 6 keys
+  'dcs_region': (int) 11
+  'dpcalls':   [list] 0 items
+  'ibs':   [list] 3 items
+    [0]:     {dict} 6 keys
+      'fireURLSync': (int) 0
+      'id': (str) 358
+      'syncOnPage': (int) 0
+      'tag': (str) img
+      'ttl': (int) 10080
+      'url':       [list] 1 items
+        [0]: (str) ...
+  'stuff':   [list] 0 items
+  'tid': (str) lC99cqIDQag=
+  'uuid': (str) 17113320919137159754484953421146465525
+
+────────────────────────────────────────────────────────────
+[6] https://ib.adnxs.com/pixie/up?pi=19340ce9-0d38-45fa-acd6-adf5f173f33e
+    数据类型: dict
+{dict} 1 keys
+  'up':   {dict} 1 keys
+    'ps':     {dict} 2 keys
+      'advertiser_id': (int) 11531482
+      'guid': (str) d184b003-ccd2-44f8-9ffb-3de8dda40048
