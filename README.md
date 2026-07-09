@@ -84,6 +84,7 @@ python inspect_hyatt_api/inspect_hyatt_api.py 上海
 - 触发方式：`workflow_dispatch` + 每小时一次
 - 执行内容：`python hyatt.py` → `python main.py`
 - 持久化方式：运行完成后自动提交 `data/` 目录，保留历史价格序列
+- 运行方式：建议使用 **self-hosted Windows runner**
 
 ### 首次启用前需要做的事
 
@@ -94,9 +95,11 @@ python inspect_hyatt_api/inspect_hyatt_api.py 上海
    - `EMAIL_RECEIVER`
    - `EMAIL_SMTP_SERVER`
    - `EMAIL_SMTP_PORT`
-3. 推送到 GitHub 后，在仓库的 `Actions` 页面手动运行一次，确认 Chrome、爬虫和邮件都正常
+3. 在 GitHub 仓库的 `Settings > Actions > Runners` 中注册一台自托管 Windows runner，并保持它在线
+4. 推送到 GitHub 后，在仓库的 `Actions` 页面手动运行一次，确认 Chrome、爬虫和邮件都正常
 
 ### 说明
 
 - GitHub Actions 的 `cron` 使用 UTC 时区；当前配置 `17 * * * *` 表示每小时第 17 分钟执行一次
 - 图表和邮件默认使用 `HYATT_DESTINATION=shanghai`，如需改成别的地区，可修改工作流中的环境变量
+- Hyatt 会对 GitHub 托管 runner 的机房 IP 返回防爬错误页 `E6020`，因此不适合直接使用 `ubuntu-latest`

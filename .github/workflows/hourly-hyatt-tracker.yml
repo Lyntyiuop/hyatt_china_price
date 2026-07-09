@@ -14,11 +14,12 @@ concurrency:
 
 jobs:
   run-tracker:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, windows, x64]
     timeout-minutes: 120
     env:
       TZ: Asia/Shanghai
       HYATT_HEADLESS: "1"
+      HYATT_FAIL_FAST: "1"
       HYATT_DESTINATION: shanghai
       EMAIL_SENDER: ${{ secrets.EMAIL_SENDER }}
       EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
@@ -46,7 +47,8 @@ jobs:
           pip install -r requirements.txt
 
       - name: Ensure data directories exist
-        run: mkdir -p data/charts
+        shell: pwsh
+        run: New-Item -ItemType Directory -Force -Path data/charts | Out-Null
 
       - name: Collect latest Hyatt prices
         run: python hyatt.py
@@ -55,16 +57,18 @@ jobs:
         run: python main.py
 
       - name: Commit refreshed data
+        shell: pwsh
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
 
-          if git diff --cached --quiet; then
-            echo "No data changes to commit."
+          git diff --cached --quiet
+          if ($LASTEXITCODE -eq 0) {
+            Write-Host "No data changes to commit."
             exit 0
-          fi
+          }
 
           git commit -m "chore: refresh hyatt price data"
-          git pull --rebase origin "${GITHUB_REF_NAME}"
-          git push origin HEAD:"${GITHUB_REF_NAME}"
+          git pull --rebase origin $env:GITHUB_REF_NAME
+          git push origin HEAD:$env:GITHUB_REF_NAME

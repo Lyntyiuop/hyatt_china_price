@@ -9,6 +9,7 @@ import json
 import os
 import sys
 import time
+from pathlib import Path
 from datetime import date, timedelta, datetime
 
 import undetected_chromedriver as uc
@@ -60,6 +61,42 @@ def create_driver():
     return uc.Chrome(**driver_kwargs)
 
 
+def should_fail_fast():
+    default = os.getenv("GITHUB_ACTIONS", "").lower() == "true"
+    return _read_bool_env("HYATT_FAIL_FAST", default)
+
+
+def save_debug_artifacts(driver, destination):
+    """保存失败现场，便于排查 CI 中的页面拦截或重定向问题。"""
+    debug_dir = Path("data") / "debug"
+    debug_dir.mkdir(parents=True, exist_ok=True)
+
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    safe_destination = destination.encode("ascii", "ignore").decode("ascii") or "hyatt"
+    base_path = debug_dir / f"{safe_destination}_{timestamp}"
+
+    html_path = base_path.with_suffix(".html")
+    screenshot_path = base_path.with_suffix(".png")
+
+    html_path.write_text(driver.page_source, encoding="utf-8")
+    try:
+        driver.save_screenshot(str(screenshot_path))
+    except Exception:
+        pass
+
+    return html_path, screenshot_path
+
+
+def build_page_debug_summary(driver):
+    current_url = driver.current_url
+    title = driver.title
+    page_source = driver.page_source
+    body_text = driver.execute_script(
+        "return document.body ? document.body.innerText.slice(0, 500) : '';"
+    )
+    return current_url, title, page_source, body_text
+
+
 def get_china_hotels(checkin_date="2026-06-05", checkout_date="2026-06-06", destination="上海"):
     """获取凯悦中国酒店列表及价格（从 SSR HTML 提取）"""
 
@@ -109,7 +146,19 @@ def get_china_hotels(checkin_date="2026-06-05", checkout_date="2026-06-06", dest
             time.sleep(1)
 
         if hotel_count == 0:
-            raise RuntimeError("未找到酒店数据，请检查页面是否正常加载")
+            current_url, title, page_source, body_text = build_page_debug_summary(driver)
+
+            if "E6020" in page_source or "Your browser did something unexpected" in page_source:
+                html_path, screenshot_path = save_debug_artifacts(driver, destination)
+                raise RuntimeError(
+                    "Hyatt 返回防爬错误页 E6020，当前运行环境的 IP/浏览器指纹可能被拦截。"
+                    f" url={current_url!r}, title={title!r}, html={html_path}, screenshot={screenshot_path}"
+                )
+
+            raise RuntimeError(
+                "未找到酒店数据，请检查页面是否正常加载。"
+                f" url={current_url!r}, title={title!r}, body={body_text!r}"
+            )
 
         print(f"  找到 {hotel_count} 个酒店卡片")
 
@@ -349,8 +398,11 @@ if __name__ == "__main__":
     province_hotels = {}  # {province_en: {hotel_id: hotel_data}}
     province_name_map = {}  # {province_en: province_cn}
 
-    total_cities = len(CITY_PROVINCE_MAP)
-    for i, (city, province, province_en) in enumerate(CITY_PROVINCE_MAP):
+    city_limit = int(os.getenv("HYATT_CITY_LIMIT", "0"))
+    city_items = CITY_PROVINCE_MAP[:city_limit] if city_limit > 0 else CITY_PROVINCE_MAP
+
+    total_cities = len(city_items)
+    for i, (city, province, province_en) in enumerate(city_items):
         province_name_map[province_en] = province
         if province_en not in province_hotels:
             province_hotels[province_en] = {}
@@ -374,6 +426,8 @@ if __name__ == "__main__":
 
         except Exception as e:
             print(f"  ✗ {city}: 获取失败 - {e}")
+            if should_fail_fast() and ("E6020" in str(e) or "防爬错误页" in str(e)):
+                raise
 
         # 城市间延迟，避免被限流
         if i < total_cities - 1:
