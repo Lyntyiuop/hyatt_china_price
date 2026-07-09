@@ -15,8 +15,9 @@ from datetime import datetime
 # 强制 stdout 使用 UTF-8
 sys.stdout.reconfigure(encoding="utf-8")
 
+ls_hyatt_brd = ['park', 'alila', 'thompson', 'grand', 'andaz', 'unbound', 'destination', 'jdv', 'centric', 'regency', 'caption']
 
-def plot_price_trends(destination="shanghai"):
+def plot_price_trends(destination="shanghai", ls_hyatt_brd=ls_hyatt_brd):
     # 1. 读取数据
     DATA_PATH = f"data/hyatt_{destination}_hotels.json"
     with open(DATA_PATH, "r", encoding="utf-8") as f:
@@ -42,6 +43,9 @@ def plot_price_trends(destination="shanghai"):
         record_time = datetime.fromisoformat(record["record_time"])
         for hotel in record["hotels"]:
             hid = hotel["hotel_id"]
+            hbrd = hotel["hotel_brand"]
+            if hbrd not in ls_hyatt_brd:
+                continue
             price = hotel["rooms"][0]["price"] if hotel["rooms"] else None
             if price is None:
                 continue

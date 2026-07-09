@@ -22,16 +22,23 @@ sys.stdout.reconfigure(encoding="utf-8")
 load_dotenv()
 
 
+def _require_env(name):
+    value = os.getenv(name)
+    if value:
+        return value
+    raise RuntimeError(f"缺少环境变量: {name}")
+
+
 def send_chart(destination="shanghai"):
     CHART_PATH = f"data/charts/{destination}_price_trends.png"
     LOWEST_HITS_PATH = f"data/{destination}_latest_is_lowest.txt"
     TOP5_PATH = f"data/{destination}_lowest_5_latest.txt"
 
-    sender = os.getenv('EMAIL_SENDER')
-    password = os.getenv('EMAIL_PASSWORD')
-    receiver = os.getenv('EMAIL_RECEIVER')
-    smtp_server = os.getenv('EMAIL_SMTP_SERVER')
-    smtp_port = int(os.getenv('EMAIL_SMTP_PORT'))
+    sender = _require_env('EMAIL_SENDER')
+    password = _require_env('EMAIL_PASSWORD')
+    receiver = _require_env('EMAIL_RECEIVER')
+    smtp_server = _require_env('EMAIL_SMTP_SERVER')
+    smtp_port = int(_require_env('EMAIL_SMTP_PORT'))
 
     current_time = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
@@ -52,6 +59,9 @@ def send_chart(destination="shanghai"):
 
     body = "\n\n".join(body_lines)
     message.attach(MIMEText(body, 'plain', 'utf-8'))
+
+    if not os.path.exists(CHART_PATH):
+        raise FileNotFoundError(f"图表文件不存在: {CHART_PATH}")
 
     with open(CHART_PATH, 'rb') as f:
         img = MIMEImage(f.read())

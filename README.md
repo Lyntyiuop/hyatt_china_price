@@ -53,6 +53,13 @@ conda activate crawler
 python main.py
 ```
 
+也可以指定图表目标地区：
+
+```bash
+set HYATT_DESTINATION=shanghai
+python main.py
+```
+
 ### API 结构分析（首次使用或网站更新后）
 
 ```bash
@@ -69,8 +76,27 @@ python inspect_hyatt_api/inspect_hyatt_api.py 上海
 | 酒店定位 | 品牌代码过滤 URL 参数 | 目的地路径参数 |
 | 价格精度 | API 精确价格 | 页面显示价格（整数） |
 
-## 定时任务配置
+## GitHub Actions 定时运行
 
-使用 Windows 任务计划程序：
-- 任务 1: 高频执行 `python hyatt.py`（建议每小时）
-- 任务 2: 低频执行 `python main.py`（建议每日）
+仓库已内置工作流文件：
+
+- `.github/workflows/hourly-hyatt-tracker.yml`
+- 触发方式：`workflow_dispatch` + 每小时一次
+- 执行内容：`python hyatt.py` → `python main.py`
+- 持久化方式：运行完成后自动提交 `data/` 目录，保留历史价格序列
+
+### 首次启用前需要做的事
+
+1. 把当前 `data/` 目录一并提交到仓库，否则 Actions 没有历史数据可续写
+2. 在 GitHub 仓库的 `Settings > Secrets and variables > Actions` 中添加：
+   - `EMAIL_SENDER`
+   - `EMAIL_PASSWORD`
+   - `EMAIL_RECEIVER`
+   - `EMAIL_SMTP_SERVER`
+   - `EMAIL_SMTP_PORT`
+3. 推送到 GitHub 后，在仓库的 `Actions` 页面手动运行一次，确认 Chrome、爬虫和邮件都正常
+
+### 说明
+
+- GitHub Actions 的 `cron` 使用 UTC 时区；当前配置 `17 * * * *` 表示每小时第 17 分钟执行一次
+- 图表和邮件默认使用 `HYATT_DESTINATION=shanghai`，如需改成别的地区，可修改工作流中的环境变量

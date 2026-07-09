@@ -6,6 +6,7 @@
 """
 
 import json
+import os
 import sys
 import time
 from datetime import date, timedelta, datetime
@@ -25,10 +26,44 @@ def _patched_del(self):
 uc.Chrome.__del__ = _patched_del
 
 
+def _read_bool_env(name, default=False):
+    value = os.getenv(name)
+    if value is None:
+        return default
+    return value.strip().lower() in {"1", "true", "yes", "on"}
+
+
+def create_driver():
+    """在本地和 GitHub Actions 中都尽量使用同一套浏览器启动逻辑。"""
+    headless_default = (
+        os.getenv("GITHUB_ACTIONS", "").lower() == "true"
+        or _read_bool_env("CI", False)
+    )
+    headless = _read_bool_env("HYATT_HEADLESS", headless_default)
+    version_main = os.getenv("HYATT_CHROME_VERSION")
+
+    options = uc.ChromeOptions()
+    options.add_argument("--window-size=1920,1080")
+    options.add_argument("--disable-dev-shm-usage")
+    options.add_argument("--no-sandbox")
+    if headless:
+        options.add_argument("--headless=new")
+
+    driver_kwargs = {
+        "headless": headless,
+        "options": options,
+        "use_subprocess": True,
+    }
+    if version_main:
+        driver_kwargs["version_main"] = int(version_main)
+
+    return uc.Chrome(**driver_kwargs)
+
+
 def get_china_hotels(checkin_date="2026-06-05", checkout_date="2026-06-06", destination="上海"):
     """获取凯悦中国酒店列表及价格（从 SSR HTML 提取）"""
 
-    driver = uc.Chrome(headless=False, use_subprocess=True, version_main=148)
+    driver = create_driver()
 
     try:
         # ========== 1. 加载搜索页面 ==========

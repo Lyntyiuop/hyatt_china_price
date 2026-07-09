@@ -1,0 +1,7940 @@
+{
+  "record_time": "2026-06-06T03:35:35.178862",
+  "checkin_date": "2026-06-05",
+  "checkout_date": "2026-06-06",
+  "destination": "河南省",
+  "hotels": []
+}{
+  "record_time": "2026-06-06T12:22:01.117377",
+  "checkin_date": "2026-06-06",
+  "checkout_date": "2026-06-07",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-06T13:16:57.792512",
+  "checkin_date": "2026-06-06",
+  "checkout_date": "2026-06-07",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-06T14:18:22.125509",
+  "checkin_date": "2026-06-06",
+  "checkout_date": "2026-06-07",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-06T15:13:53.927997",
+  "checkin_date": "2026-06-06",
+  "checkout_date": "2026-06-07",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-06T16:18:00.535164",
+  "checkin_date": "2026-06-06",
+  "checkout_date": "2026-06-07",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-06T17:12:57.444506",
+  "checkin_date": "2026-06-06",
+  "checkout_date": "2026-06-07",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-06T18:13:45.521800",
+  "checkin_date": "2026-06-06",
+  "checkout_date": "2026-06-07",
+  "destination": "河南省",
+  "hotels": []
+}{
+  "record_time": "2026-06-06T19:15:21.142324",
+  "checkin_date": "2026-06-06",
+  "checkout_date": "2026-06-07",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 386,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-06T20:14:47.321927",
+  "checkin_date": "2026-06-06",
+  "checkout_date": "2026-06-07",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-07T12:11:56.945805",
+  "checkin_date": "2026-06-07",
+  "checkout_date": "2026-06-08",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-07T13:14:44.924440",
+  "checkin_date": "2026-06-07",
+  "checkout_date": "2026-06-08",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-07T14:14:09.553817",
+  "checkin_date": "2026-06-07",
+  "checkout_date": "2026-06-08",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-07T15:13:22.726727",
+  "checkin_date": "2026-06-07",
+  "checkout_date": "2026-06-08",
+  "destination": "河南省",
+  "hotels": []
+}{
+  "record_time": "2026-06-07T16:14:39.233128",
+  "checkin_date": "2026-06-07",
+  "checkout_date": "2026-06-08",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-07T18:01:13.821499",
+  "checkin_date": "2026-06-07",
+  "checkout_date": "2026-06-08",
+  "destination": "河南省",
+  "hotels": []
+}{
+  "record_time": "2026-06-07T19:14:54.386943",
+  "checkin_date": "2026-06-07",
+  "checkout_date": "2026-06-08",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-07T21:04:42.796917",
+  "checkin_date": "2026-06-07",
+  "checkout_date": "2026-06-08",
+  "destination": "河南省",
+  "hotels": []
+}{
+  "record_time": "2026-06-07T22:05:11.450854",
+  "checkin_date": "2026-06-07",
+  "checkout_date": "2026-06-08",
+  "destination": "河南省",
+  "hotels": []
+}{
+  "record_time": "2026-06-07T23:26:51.915600",
+  "checkin_date": "2026-06-07",
+  "checkout_date": "2026-06-08",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-08T00:43:50.949202",
+  "checkin_date": "2026-06-08",
+  "checkout_date": "2026-06-09",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-08T01:14:20.494796",
+  "checkin_date": "2026-06-08",
+  "checkout_date": "2026-06-09",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-08T01:41:40.093404",
+  "checkin_date": "2026-06-08",
+  "checkout_date": "2026-06-09",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-08T02:11:57.842295",
+  "checkin_date": "2026-06-08",
+  "checkout_date": "2026-06-09",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-08T02:40:08.631966",
+  "checkin_date": "2026-06-08",
+  "checkout_date": "2026-06-09",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-08T03:12:57.334963",
+  "checkin_date": "2026-06-08",
+  "checkout_date": "2026-06-09",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-08T03:37:34.520672",
+  "checkin_date": "2026-06-08",
+  "checkout_date": "2026-06-09",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-08T04:13:34.068311",
+  "checkin_date": "2026-06-08",
+  "checkout_date": "2026-06-09",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-08T04:36:38.908545",
+  "checkin_date": "2026-06-08",
+  "checkout_date": "2026-06-09",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-08T05:12:25.774039",
+  "checkin_date": "2026-06-08",
+  "checkout_date": "2026-06-09",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-08T05:39:30.825951",
+  "checkin_date": "2026-06-08",
+  "checkout_date": "2026-06-09",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-08T06:11:41.201920",
+  "checkin_date": "2026-06-08",
+  "checkout_date": "2026-06-09",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-08T06:36:28.946441",
+  "checkin_date": "2026-06-08",
+  "checkout_date": "2026-06-09",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-08T07:16:41.196513",
+  "checkin_date": "2026-06-08",
+  "checkout_date": "2026-06-09",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-08T07:38:02.469094",
+  "checkin_date": "2026-06-08",
+  "checkout_date": "2026-06-09",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-08T08:13:24.793926",
+  "checkin_date": "2026-06-08",
+  "checkout_date": "2026-06-09",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-08T08:36:31.384232",
+  "checkin_date": "2026-06-08",
+  "checkout_date": "2026-06-09",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-08T09:15:25.441624",
+  "checkin_date": "2026-06-08",
+  "checkout_date": "2026-06-09",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-08T09:51:23.726389",
+  "checkin_date": "2026-06-08",
+  "checkout_date": "2026-06-09",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-08T10:38:00.552563",
+  "checkin_date": "2026-06-08",
+  "checkout_date": "2026-06-09",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-08T21:31:54.138240",
+  "checkin_date": "2026-06-08",
+  "checkout_date": "2026-06-09",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-08T22:13:26.607596",
+  "checkin_date": "2026-06-08",
+  "checkout_date": "2026-06-09",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-08T23:14:46.734147",
+  "checkin_date": "2026-06-08",
+  "checkout_date": "2026-06-09",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-09T00:14:32.617565",
+  "checkin_date": "2026-06-09",
+  "checkout_date": "2026-06-10",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-09T02:13:41.140643",
+  "checkin_date": "2026-06-09",
+  "checkout_date": "2026-06-10",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-09T13:26:51.712420",
+  "checkin_date": "2026-06-09",
+  "checkout_date": "2026-06-10",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-09T14:14:15.753932",
+  "checkin_date": "2026-06-09",
+  "checkout_date": "2026-06-10",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-09T15:15:33.676934",
+  "checkin_date": "2026-06-09",
+  "checkout_date": "2026-06-10",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-09T16:17:29.873904",
+  "checkin_date": "2026-06-09",
+  "checkout_date": "2026-06-10",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-09T17:13:49.142063",
+  "checkin_date": "2026-06-09",
+  "checkout_date": "2026-06-10",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-09T18:18:04.877532",
+  "checkin_date": "2026-06-09",
+  "checkout_date": "2026-06-10",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-09T19:13:12.951523",
+  "checkin_date": "2026-06-09",
+  "checkout_date": "2026-06-10",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-09T20:13:52.717663",
+  "checkin_date": "2026-06-09",
+  "checkout_date": "2026-06-10",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-10T00:05:36.202396",
+  "checkin_date": "2026-06-09",
+  "checkout_date": "2026-06-10",
+  "destination": "河南省",
+  "hotels": []
+}{
+  "record_time": "2026-06-10T01:16:17.247261",
+  "checkin_date": "2026-06-10",
+  "checkout_date": "2026-06-11",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-10T19:28:24.302294",
+  "checkin_date": "2026-06-10",
+  "checkout_date": "2026-06-11",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-10T20:13:52.461691",
+  "checkin_date": "2026-06-10",
+  "checkout_date": "2026-06-11",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-10T21:21:31.608446",
+  "checkin_date": "2026-06-10",
+  "checkout_date": "2026-06-11",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 377,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-10T22:15:43.281342",
+  "checkin_date": "2026-06-10",
+  "checkout_date": "2026-06-11",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 377,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-10T23:15:58.557709",
+  "checkin_date": "2026-06-10",
+  "checkout_date": "2026-06-11",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-11T00:15:10.531673",
+  "checkin_date": "2026-06-11",
+  "checkout_date": "2026-06-12",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-11T01:58:59.876112",
+  "checkin_date": "2026-06-11",
+  "checkout_date": "2026-06-12",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-13T08:17:33.590062",
+  "checkin_date": "2026-06-13",
+  "checkout_date": "2026-06-14",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-13T09:18:52.043845",
+  "checkin_date": "2026-06-13",
+  "checkout_date": "2026-06-14",
+  "destination": "河南省",
+  "hotels": []
+}{
+  "record_time": "2026-06-13T10:15:51.273457",
+  "checkin_date": "2026-06-13",
+  "checkout_date": "2026-06-14",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-13T12:16:25.214218",
+  "checkin_date": "2026-06-13",
+  "checkout_date": "2026-06-14",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-13T13:17:56.287202",
+  "checkin_date": "2026-06-13",
+  "checkout_date": "2026-06-14",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-13T14:17:34.766183",
+  "checkin_date": "2026-06-13",
+  "checkout_date": "2026-06-14",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-13T15:15:54.532502",
+  "checkin_date": "2026-06-13",
+  "checkout_date": "2026-06-14",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 377,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-13T16:17:59.605919",
+  "checkin_date": "2026-06-13",
+  "checkout_date": "2026-06-14",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-13T17:21:41.227606",
+  "checkin_date": "2026-06-13",
+  "checkout_date": "2026-06-14",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-13T18:21:54.064573",
+  "checkin_date": "2026-06-13",
+  "checkout_date": "2026-06-14",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-13T19:24:21.662813",
+  "checkin_date": "2026-06-13",
+  "checkout_date": "2026-06-14",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-13T20:20:26.147081",
+  "checkin_date": "2026-06-13",
+  "checkout_date": "2026-06-14",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-13T21:21:57.481853",
+  "checkin_date": "2026-06-13",
+  "checkout_date": "2026-06-14",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-13T22:18:25.178662",
+  "checkin_date": "2026-06-13",
+  "checkout_date": "2026-06-14",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 377,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-14T00:18:07.464052",
+  "checkin_date": "2026-06-14",
+  "checkout_date": "2026-06-15",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-14T01:16:48.132445",
+  "checkin_date": "2026-06-14",
+  "checkout_date": "2026-06-15",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-14T12:51:11.579015",
+  "checkin_date": "2026-06-14",
+  "checkout_date": "2026-06-15",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-14T13:35:43.068109",
+  "checkin_date": "2026-06-14",
+  "checkout_date": "2026-06-15",
+  "destination": "河南省",
+  "hotels": []
+}{
+  "record_time": "2026-06-14T14:35:17.222296",
+  "checkin_date": "2026-06-14",
+  "checkout_date": "2026-06-15",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-14T15:18:34.300252",
+  "checkin_date": "2026-06-14",
+  "checkout_date": "2026-06-15",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-14T16:17:20.988383",
+  "checkin_date": "2026-06-14",
+  "checkout_date": "2026-06-15",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-14T17:21:27.817759",
+  "checkin_date": "2026-06-14",
+  "checkout_date": "2026-06-15",
+  "destination": "河南省",
+  "hotels": []
+}{
+  "record_time": "2026-06-14T18:19:45.556287",
+  "checkin_date": "2026-06-14",
+  "checkout_date": "2026-06-15",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-14T19:18:40.950675",
+  "checkin_date": "2026-06-14",
+  "checkout_date": "2026-06-15",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-14T20:18:49.384923",
+  "checkin_date": "2026-06-14",
+  "checkout_date": "2026-06-15",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-14T21:19:00.378737",
+  "checkin_date": "2026-06-14",
+  "checkout_date": "2026-06-15",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-14T22:16:47.632480",
+  "checkin_date": "2026-06-14",
+  "checkout_date": "2026-06-15",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-14T23:19:46.148517",
+  "checkin_date": "2026-06-14",
+  "checkout_date": "2026-06-15",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-15T00:20:21.629520",
+  "checkin_date": "2026-06-15",
+  "checkout_date": "2026-06-16",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-15T01:16:40.792821",
+  "checkin_date": "2026-06-15",
+  "checkout_date": "2026-06-16",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-15T02:19:14.546433",
+  "checkin_date": "2026-06-15",
+  "checkout_date": "2026-06-16",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-15T13:20:50.419090",
+  "checkin_date": "2026-06-15",
+  "checkout_date": "2026-06-16",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-15T14:12:22.357356",
+  "checkin_date": "2026-06-15",
+  "checkout_date": "2026-06-16",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-15T15:13:10.729120",
+  "checkin_date": "2026-06-15",
+  "checkout_date": "2026-06-16",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-15T16:15:05.938341",
+  "checkin_date": "2026-06-15",
+  "checkout_date": "2026-06-16",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-15T17:14:27.388550",
+  "checkin_date": "2026-06-15",
+  "checkout_date": "2026-06-16",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-15T18:15:38.207732",
+  "checkin_date": "2026-06-15",
+  "checkout_date": "2026-06-16",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-15T19:18:01.836491",
+  "checkin_date": "2026-06-15",
+  "checkout_date": "2026-06-16",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-15T21:20:12.845750",
+  "checkin_date": "2026-06-15",
+  "checkout_date": "2026-06-16",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-15T22:21:41.225161",
+  "checkin_date": "2026-06-15",
+  "checkout_date": "2026-06-16",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-15T23:18:41.794622",
+  "checkin_date": "2026-06-15",
+  "checkout_date": "2026-06-16",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-16T00:23:35.561560",
+  "checkin_date": "2026-06-16",
+  "checkout_date": "2026-06-17",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-16T01:18:51.513744",
+  "checkin_date": "2026-06-16",
+  "checkout_date": "2026-06-17",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-16T02:15:51.058849",
+  "checkin_date": "2026-06-16",
+  "checkout_date": "2026-06-17",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-16T03:17:40.057346",
+  "checkin_date": "2026-06-16",
+  "checkout_date": "2026-06-17",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-16T15:36:47.322086",
+  "checkin_date": "2026-06-16",
+  "checkout_date": "2026-06-17",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 386,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-16T16:18:44.704601",
+  "checkin_date": "2026-06-16",
+  "checkout_date": "2026-06-17",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 368,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-16T17:11:58.316306",
+  "checkin_date": "2026-06-16",
+  "checkout_date": "2026-06-17",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 386,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-16T18:17:05.039844",
+  "checkin_date": "2026-06-16",
+  "checkout_date": "2026-06-17",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 368,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-16T19:21:57.930156",
+  "checkin_date": "2026-06-16",
+  "checkout_date": "2026-06-17",
+  "destination": "河南省",
+  "hotels": []
+}{
+  "record_time": "2026-06-16T20:15:08.250431",
+  "checkin_date": "2026-06-16",
+  "checkout_date": "2026-06-17",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 386,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-16T21:16:44.394914",
+  "checkin_date": "2026-06-16",
+  "checkout_date": "2026-06-17",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 386,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-16T22:14:31.794337",
+  "checkin_date": "2026-06-16",
+  "checkout_date": "2026-06-17",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 386,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-17T15:57:46.819312",
+  "checkin_date": "2026-06-17",
+  "checkout_date": "2026-06-18",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-17T16:58:53.438390",
+  "checkin_date": "2026-06-17",
+  "checkout_date": "2026-06-18",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-17T18:01:29.261608",
+  "checkin_date": "2026-06-17",
+  "checkout_date": "2026-06-18",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-17T19:48:02.592213",
+  "checkin_date": "2026-06-17",
+  "checkout_date": "2026-06-18",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 377,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-18T00:27:00.927057",
+  "checkin_date": "2026-06-17",
+  "checkout_date": "2026-06-18",
+  "destination": "河南省",
+  "hotels": []
+}{
+  "record_time": "2026-06-18T03:40:51.270374",
+  "checkin_date": "2026-06-18",
+  "checkout_date": "2026-06-19",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-18T03:59:12.437580",
+  "checkin_date": "2026-06-18",
+  "checkout_date": "2026-06-19",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-18T04:23:03.168540",
+  "checkin_date": "2026-06-18",
+  "checkout_date": "2026-06-19",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-18T04:59:39.430059",
+  "checkin_date": "2026-06-18",
+  "checkout_date": "2026-06-19",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-18T15:08:46.400544",
+  "checkin_date": "2026-06-18",
+  "checkout_date": "2026-06-19",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-18T15:38:20.733452",
+  "checkin_date": "2026-06-18",
+  "checkout_date": "2026-06-19",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-18T15:56:57.664394",
+  "checkin_date": "2026-06-18",
+  "checkout_date": "2026-06-19",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-18T16:22:55.989367",
+  "checkin_date": "2026-06-18",
+  "checkout_date": "2026-06-19",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-18T16:58:47.502514",
+  "checkin_date": "2026-06-18",
+  "checkout_date": "2026-06-19",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 377,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-18T17:33:47.560712",
+  "checkin_date": "2026-06-18",
+  "checkout_date": "2026-06-19",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 377,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-18T17:57:18.454141",
+  "checkin_date": "2026-06-18",
+  "checkout_date": "2026-06-19",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 377,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-18T20:17:11.267022",
+  "checkin_date": "2026-06-18",
+  "checkout_date": "2026-06-19",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-18T22:56:40.689928",
+  "checkin_date": "2026-06-18",
+  "checkout_date": "2026-06-19",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-18T23:23:38.111671",
+  "checkin_date": "2026-06-18",
+  "checkout_date": "2026-06-19",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 377,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-18T23:56:43.024226",
+  "checkin_date": "2026-06-18",
+  "checkout_date": "2026-06-19",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 377,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-19T00:18:32.641979",
+  "checkin_date": "2026-06-19",
+  "checkout_date": "2026-06-20",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 449,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-19T00:57:13.159927",
+  "checkin_date": "2026-06-19",
+  "checkout_date": "2026-06-20",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 449,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-19T01:14:10.444014",
+  "checkin_date": "2026-06-19",
+  "checkout_date": "2026-06-20",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 449,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-19T01:57:47.237299",
+  "checkin_date": "2026-06-19",
+  "checkout_date": "2026-06-20",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 467,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-19T02:16:52.783715",
+  "checkin_date": "2026-06-19",
+  "checkout_date": "2026-06-20",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 467,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-19T03:14:10.097472",
+  "checkin_date": "2026-06-19",
+  "checkout_date": "2026-06-20",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 467,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-19T15:44:03.829557",
+  "checkin_date": "2026-06-19",
+  "checkout_date": "2026-06-20",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 467,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-19T16:13:38.586086",
+  "checkin_date": "2026-06-19",
+  "checkout_date": "2026-06-20",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 467,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-19T20:05:30.229761",
+  "checkin_date": "2026-06-19",
+  "checkout_date": "2026-06-20",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 476,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-19T22:20:10.282030",
+  "checkin_date": "2026-06-19",
+  "checkout_date": "2026-06-20",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 449,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-20T15:24:53.669861",
+  "checkin_date": "2026-06-20",
+  "checkout_date": "2026-06-21",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 449,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-20T16:21:06.805392",
+  "checkin_date": "2026-06-20",
+  "checkout_date": "2026-06-21",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 413,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-20T17:18:15.379421",
+  "checkin_date": "2026-06-20",
+  "checkout_date": "2026-06-21",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 413,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-20T17:36:19.550946",
+  "checkin_date": "2026-06-20",
+  "checkout_date": "2026-06-21",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 413,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-20T18:27:57.205115",
+  "checkin_date": "2026-06-20",
+  "checkout_date": "2026-06-21",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 449,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-20T19:22:30.831558",
+  "checkin_date": "2026-06-20",
+  "checkout_date": "2026-06-21",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 449,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-20T20:22:56.320952",
+  "checkin_date": "2026-06-20",
+  "checkout_date": "2026-06-21",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 449,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-20T21:17:43.518537",
+  "checkin_date": "2026-06-20",
+  "checkout_date": "2026-06-21",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 449,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-20T21:34:55.793607",
+  "checkin_date": "2026-06-20",
+  "checkout_date": "2026-06-21",
+  "destination": "河南省",
+  "hotels": []
+}{
+  "record_time": "2026-06-20T22:21:24.073595",
+  "checkin_date": "2026-06-20",
+  "checkout_date": "2026-06-21",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 449,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-20T23:37:31.387022",
+  "checkin_date": "2026-06-20",
+  "checkout_date": "2026-06-21",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 449,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T04:24:20.211918",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T05:16:01.766399",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T05:31:27.315395",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T06:14:50.222646",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T06:33:10.423581",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T07:14:35.580641",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T07:31:17.950886",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T08:14:49.560182",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T08:31:23.798749",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T09:14:31.173365",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T09:31:18.322720",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T10:14:55.087523",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T10:31:16.941354",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T11:15:38.826112",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T11:31:16.821915",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T12:23:19.197179",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": []
+}{
+  "record_time": "2026-06-21T13:22:47.550939",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": []
+}{
+  "record_time": "2026-06-21T14:22:16.695956",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T15:23:16.820225",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T16:22:29.182350",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T17:24:15.852427",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T18:24:04.336258",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T19:17:44.572882",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T20:19:07.803379",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T21:27:07.720869",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T22:27:51.218917",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-21T23:25:51.911203",
+  "checkin_date": "2026-06-21",
+  "checkout_date": "2026-06-22",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-22T00:16:58.825889",
+  "checkin_date": "2026-06-22",
+  "checkout_date": "2026-06-23",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-22T01:17:30.656645",
+  "checkin_date": "2026-06-22",
+  "checkout_date": "2026-06-23",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-22T02:21:36.839597",
+  "checkin_date": "2026-06-22",
+  "checkout_date": "2026-06-23",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-22T03:22:04.329327",
+  "checkin_date": "2026-06-22",
+  "checkout_date": "2026-06-23",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-22T04:15:04.358515",
+  "checkin_date": "2026-06-22",
+  "checkout_date": "2026-06-23",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-22T05:12:18.126287",
+  "checkin_date": "2026-06-22",
+  "checkout_date": "2026-06-23",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-22T06:12:42.694370",
+  "checkin_date": "2026-06-22",
+  "checkout_date": "2026-06-23",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-22T07:20:05.276660",
+  "checkin_date": "2026-06-22",
+  "checkout_date": "2026-06-23",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-22T16:57:39.867464",
+  "checkin_date": "2026-06-22",
+  "checkout_date": "2026-06-23",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-22T18:13:18.221962",
+  "checkin_date": "2026-06-22",
+  "checkout_date": "2026-06-23",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-22T20:16:48.358880",
+  "checkin_date": "2026-06-22",
+  "checkout_date": "2026-06-23",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-22T21:16:29.124570",
+  "checkin_date": "2026-06-22",
+  "checkout_date": "2026-06-23",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-22T22:16:13.843254",
+  "checkin_date": "2026-06-22",
+  "checkout_date": "2026-06-23",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-22T23:16:44.108319",
+  "checkin_date": "2026-06-22",
+  "checkout_date": "2026-06-23",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-23T01:22:24.245336",
+  "checkin_date": "2026-06-23",
+  "checkout_date": "2026-06-24",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-23T02:17:46.144316",
+  "checkin_date": "2026-06-23",
+  "checkout_date": "2026-06-24",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-23T03:13:59.573185",
+  "checkin_date": "2026-06-23",
+  "checkout_date": "2026-06-24",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-23T04:13:29.097170",
+  "checkin_date": "2026-06-23",
+  "checkout_date": "2026-06-24",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-23T05:13:57.367393",
+  "checkin_date": "2026-06-23",
+  "checkout_date": "2026-06-24",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-23T06:13:51.190560",
+  "checkin_date": "2026-06-23",
+  "checkout_date": "2026-06-24",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-23T07:13:57.532349",
+  "checkin_date": "2026-06-23",
+  "checkout_date": "2026-06-24",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-23T08:15:12.954879",
+  "checkin_date": "2026-06-23",
+  "checkout_date": "2026-06-24",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-23T12:18:49.209669",
+  "checkin_date": "2026-06-23",
+  "checkout_date": "2026-06-24",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-23T15:23:12.429656",
+  "checkin_date": "2026-06-23",
+  "checkout_date": "2026-06-24",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-23T16:12:43.962940",
+  "checkin_date": "2026-06-23",
+  "checkout_date": "2026-06-24",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-23T17:12:46.868177",
+  "checkin_date": "2026-06-23",
+  "checkout_date": "2026-06-24",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-23T18:12:42.664661",
+  "checkin_date": "2026-06-23",
+  "checkout_date": "2026-06-24",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-23T19:13:26.279294",
+  "checkin_date": "2026-06-23",
+  "checkout_date": "2026-06-24",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-23T20:12:53.561421",
+  "checkin_date": "2026-06-23",
+  "checkout_date": "2026-06-24",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-23T21:13:08.412538",
+  "checkin_date": "2026-06-23",
+  "checkout_date": "2026-06-24",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-23T22:13:08.843331",
+  "checkin_date": "2026-06-23",
+  "checkout_date": "2026-06-24",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 377,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-23T23:13:15.047007",
+  "checkin_date": "2026-06-23",
+  "checkout_date": "2026-06-24",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 377,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-24T00:13:40.820317",
+  "checkin_date": "2026-06-24",
+  "checkout_date": "2026-06-25",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 377,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-24T17:24:52.106262",
+  "checkin_date": "2026-06-24",
+  "checkout_date": "2026-06-25",
+  "destination": "河南省",
+  "hotels": []
+}{
+  "record_time": "2026-06-24T19:13:31.421361",
+  "checkin_date": "2026-06-24",
+  "checkout_date": "2026-06-25",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 377,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-24T20:18:06.935866",
+  "checkin_date": "2026-06-24",
+  "checkout_date": "2026-06-25",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 377,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-24T21:36:33.286596",
+  "checkin_date": "2026-06-24",
+  "checkout_date": "2026-06-25",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 377,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-24T22:14:42.218955",
+  "checkin_date": "2026-06-24",
+  "checkout_date": "2026-06-25",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 404,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-24T23:15:22.792213",
+  "checkin_date": "2026-06-24",
+  "checkout_date": "2026-06-25",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 404,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-25T00:14:35.157928",
+  "checkin_date": "2026-06-25",
+  "checkout_date": "2026-06-26",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-25T01:14:53.872920",
+  "checkin_date": "2026-06-25",
+  "checkout_date": "2026-06-26",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-25T02:14:51.281134",
+  "checkin_date": "2026-06-25",
+  "checkout_date": "2026-06-26",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-25T03:16:03.603844",
+  "checkin_date": "2026-06-25",
+  "checkout_date": "2026-06-26",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-25T07:03:39.521901",
+  "checkin_date": "2026-06-25",
+  "checkout_date": "2026-06-26",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-25T11:52:22.006703",
+  "checkin_date": "2026-06-25",
+  "checkout_date": "2026-06-26",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 368,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-25T12:13:11.457784",
+  "checkin_date": "2026-06-25",
+  "checkout_date": "2026-06-26",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 368,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-25T13:13:30.038575",
+  "checkin_date": "2026-06-25",
+  "checkout_date": "2026-06-26",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 386,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-25T14:14:47.192388",
+  "checkin_date": "2026-06-25",
+  "checkout_date": "2026-06-26",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 386,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-25T15:13:12.072370",
+  "checkin_date": "2026-06-25",
+  "checkout_date": "2026-06-26",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-25T16:14:03.739916",
+  "checkin_date": "2026-06-25",
+  "checkout_date": "2026-06-26",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-25T17:13:15.089623",
+  "checkin_date": "2026-06-25",
+  "checkout_date": "2026-06-26",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-25T18:20:45.853171",
+  "checkin_date": "2026-06-25",
+  "checkout_date": "2026-06-26",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 368,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-25T19:18:56.671386",
+  "checkin_date": "2026-06-25",
+  "checkout_date": "2026-06-26",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 386,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-25T20:23:36.379452",
+  "checkin_date": "2026-06-25",
+  "checkout_date": "2026-06-26",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 368,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-25T22:15:59.557465",
+  "checkin_date": "2026-06-25",
+  "checkout_date": "2026-06-26",
+  "destination": "河南省",
+  "hotels": []
+}{
+  "record_time": "2026-06-25T23:16:56.733881",
+  "checkin_date": "2026-06-25",
+  "checkout_date": "2026-06-26",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 368,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-26T01:14:53.182036",
+  "checkin_date": "2026-06-26",
+  "checkout_date": "2026-06-27",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-26T02:16:12.183253",
+  "checkin_date": "2026-06-26",
+  "checkout_date": "2026-06-27",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-26T03:13:48.538414",
+  "checkin_date": "2026-06-26",
+  "checkout_date": "2026-06-27",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-26T04:16:04.936943",
+  "checkin_date": "2026-06-26",
+  "checkout_date": "2026-06-27",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-26T13:14:22.695212",
+  "checkin_date": "2026-06-26",
+  "checkout_date": "2026-06-27",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-26T19:31:40.003091",
+  "checkin_date": "2026-06-26",
+  "checkout_date": "2026-06-27",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 377,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-26T21:16:12.879991",
+  "checkin_date": "2026-06-26",
+  "checkout_date": "2026-06-27",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-26T22:17:07.229036",
+  "checkin_date": "2026-06-26",
+  "checkout_date": "2026-06-27",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-27T00:21:39.086617",
+  "checkin_date": "2026-06-27",
+  "checkout_date": "2026-06-28",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-27T01:18:36.381764",
+  "checkin_date": "2026-06-27",
+  "checkout_date": "2026-06-28",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-27T02:18:04.872038",
+  "checkin_date": "2026-06-27",
+  "checkout_date": "2026-06-28",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-27T09:05:26.853562",
+  "checkin_date": "2026-06-27",
+  "checkout_date": "2026-06-28",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-27T11:13:18.503825",
+  "checkin_date": "2026-06-27",
+  "checkout_date": "2026-06-28",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-27T12:48:25.833179",
+  "checkin_date": "2026-06-27",
+  "checkout_date": "2026-06-28",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 377,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-27T20:55:54.388334",
+  "checkin_date": "2026-06-27",
+  "checkout_date": "2026-06-28",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 395,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-27T21:14:57.709457",
+  "checkin_date": "2026-06-27",
+  "checkout_date": "2026-06-28",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 395,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-27T22:13:07.474683",
+  "checkin_date": "2026-06-27",
+  "checkout_date": "2026-06-28",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 395,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-28T14:20:42.265198",
+  "checkin_date": "2026-06-28",
+  "checkout_date": "2026-06-29",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-28T15:12:32.104899",
+  "checkin_date": "2026-06-28",
+  "checkout_date": "2026-06-29",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-28T15:45:14.755089",
+  "checkin_date": "2026-06-28",
+  "checkout_date": "2026-06-29",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-28T16:14:47.148534",
+  "checkin_date": "2026-06-28",
+  "checkout_date": "2026-06-29",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-28T16:44:48.098797",
+  "checkin_date": "2026-06-28",
+  "checkout_date": "2026-06-29",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-28T17:11:47.641478",
+  "checkin_date": "2026-06-28",
+  "checkout_date": "2026-06-29",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-28T17:43:59.146833",
+  "checkin_date": "2026-06-28",
+  "checkout_date": "2026-06-29",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-28T18:44:34.375687",
+  "checkin_date": "2026-06-28",
+  "checkout_date": "2026-06-29",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-28T19:43:56.973024",
+  "checkin_date": "2026-06-28",
+  "checkout_date": "2026-06-29",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-28T20:43:38.148016",
+  "checkin_date": "2026-06-28",
+  "checkout_date": "2026-06-29",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-29T15:36:53.973794",
+  "checkin_date": "2026-06-29",
+  "checkout_date": "2026-06-30",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 377,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-29T18:33:04.396458",
+  "checkin_date": "2026-06-29",
+  "checkout_date": "2026-06-30",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-29T23:34:36.907514",
+  "checkin_date": "2026-06-29",
+  "checkout_date": "2026-06-30",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 350,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-30T00:12:32.927921",
+  "checkin_date": "2026-06-30",
+  "checkout_date": "2026-07-01",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-30T00:34:44.198894",
+  "checkin_date": "2026-06-30",
+  "checkout_date": "2026-07-01",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-30T01:11:56.690174",
+  "checkin_date": "2026-06-30",
+  "checkout_date": "2026-07-01",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-30T01:34:42.541289",
+  "checkin_date": "2026-06-30",
+  "checkout_date": "2026-07-01",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-30T02:12:03.292656",
+  "checkin_date": "2026-06-30",
+  "checkout_date": "2026-07-01",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-30T02:34:36.356780",
+  "checkin_date": "2026-06-30",
+  "checkout_date": "2026-07-01",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-30T03:11:56.429160",
+  "checkin_date": "2026-06-30",
+  "checkout_date": "2026-07-01",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-30T03:34:31.858648",
+  "checkin_date": "2026-06-30",
+  "checkout_date": "2026-07-01",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-30T04:11:58.409910",
+  "checkin_date": "2026-06-30",
+  "checkout_date": "2026-07-01",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-30T04:34:34.304045",
+  "checkin_date": "2026-06-30",
+  "checkout_date": "2026-07-01",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-30T05:11:40.936177",
+  "checkin_date": "2026-06-30",
+  "checkout_date": "2026-07-01",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-30T05:34:33.427345",
+  "checkin_date": "2026-06-30",
+  "checkout_date": "2026-07-01",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-30T06:13:45.302068",
+  "checkin_date": "2026-06-30",
+  "checkout_date": "2026-07-01",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-30T06:36:00.808473",
+  "checkin_date": "2026-06-30",
+  "checkout_date": "2026-07-01",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-30T07:13:09.614853",
+  "checkin_date": "2026-06-30",
+  "checkout_date": "2026-07-01",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-30T07:35:05.126241",
+  "checkin_date": "2026-06-30",
+  "checkout_date": "2026-07-01",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-06-30T08:15:08.250428",
+  "checkin_date": "2026-06-30",
+  "checkout_date": "2026-07-01",
+  "destination": "河南省",
+  "hotels": [
+    {
+      "hotel_id": "uc113",
+      "hotel_name": "许昌天使城逸扉酒店",
+      "hotel_name_en": "许昌天使城逸扉酒店",
+      "hotel_brand": "urcove",
+      "opening_date": "",
+      "latitude": "",
+      "longitude": "",
+      "rooms": [
+        {
+          "name": "最低含税价",
+          "price": 359,
+          "currency": "CNY",
+          "rate_plan": "标准价"
+        }
+      ],
+      "award_category": 10,
+      "rating": null,
+      "review_count": null,
+      "distance_km": "0.3838957232764427",
+      "is_new": false
+    }
+  ]
+}{
+  "record_time": "2026-07-03T07:26:09.034415",
+  "checkin_date": "2026-07-03",
+  "checkout_date": "2026-07-04",
+  "destination": "河南省",
+  "hotels": []
+}{
+  "record_time": "2026-07-05T03:41:51.809074",
+  "checkin_date": "2026-07-05",
+  "checkout_date": "2026-07-06",
+  "destination": "河南省",
+  "hotels": []
+}{
+  "record_time": "2026-07-08T06:17:26.743289",
+  "checkin_date": "2026-07-08",
+  "checkout_date": "2026-07-09",
+  "destination": "河南省",
+  "hotels": []
+}{
+  "record_time": "2026-07-08T23:10:54.321283",
+  "checkin_date": "2026-07-08",
+  "checkout_date": "2026-07-09",
+  "destination": "河南省",
+  "hotels": []
+}{
+  "record_time": "2026-07-09T16:43:38.956203",
+  "checkin_date": "2026-07-09",
+  "checkout_date": "2026-07-10",
+  "destination": "河南省",
+  "hotels": []
+}{
+  "record_time": "2026-07-09T22:38:16.344725",
+  "checkin_date": "2026-07-09",
+  "checkout_date": "2026-07-10",
+  "destination": "河南省",
+  "hotels": []
+}
